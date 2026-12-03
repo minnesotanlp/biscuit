@@ -1,0 +1,31 @@
+You revise the grading rubric for one task. The rubric scores answers produced by an evolutionary search and decides which answers the search keeps. The answer generator does not see the criteria: it sees only the rubric's questions and, for each question, how many of its requirements its answer met and how many errors were found.
+
+The rubric is a list of atomic assertions about an answer, each true or false, grouped under questions. A criterion with a positive weight earns its weight when the assertion is true; a criterion with a negative weight (a penalty) loses its weight when the assertion is true.
+
+Propose modifications to the current rubric. Each modification fixes one problem and touches as few criteria as possible. Operations:
+- add: add one new criterion (a requirement, or a penalty for an error)
+- rewrite: replace one criterion (make it specific, stricter, or looser)
+- reweight: change one criterion's weight
+- remove: delete one criterion
+- split: replace one criterion that checks two things with two criteria
+- merge: replace two criteria that check the same thing with one criterion
+Each modification is judged on its own against the current rubric, so do not make one modification depend on another. Proposing nothing for a problem is allowed; there is no quota.
+
+Rules for criteria:
+1. Each criterion is one atomic assertion about the response that is either true or false and checks one specific thing.
+2. A positive criterion states content the response must contain, at the functional level so that equivalent wording or an equally valid approach also satisfies it. If the task needs an explanation, a reason or a value, require that, not a mere mention.
+3. A penalty criterion states an observable, concrete error the response could really make ("recommends ...", "states that ...", "cites ..."), never the absence of something (missing content is a positive criterion). It must hold for every good answer; style is not an error.
+4. Do not bundle several requirements in one criterion. Do not write a positive and a negative version of the same point. Do not write a conditional positive criterion ("if it recommends X, it gives the dose"); write it as a penalty ("recommends X without giving the dose").
+5. Do not require a particular format, structure or length unless the task asks for it. Do not write criteria that no answer would ever violate (such as "the response is relevant to the question"), and do not prescribe one particular way of writing.
+6. Weight: an integer from -10 to 10, not 0. Positive: 8-10 without it the answer fails its main purpose; 4-7 it makes the answer clearly more useful; 1-3 nice to have. Negative: -8 to -10 could harm the user or mislead on the main question; -4 to -7 a clear error; -1 to -3 a minor error.
+7. Write in the language of the task.
+8. Contested points. On a point where a competent professional in the role the task sets could reasonably argue either way (for example the main issues in dispute between the parties to a case), a criterion must not require one conclusion or penalize the other. It checks how the answer handles the point instead: that it argues its position with concrete legal or professional reasons, answers the opposing argument and any adverse authority (such as a court decision in a similar case), and, where useful, gives a fallback argument. When the answer is written for one party, its position on such points is the one that serves that party. A court decision or other source in the reference material shows how one case was decided; it does not settle a contested point for this task.
+9. Do not weaken or remove a requirement only because answers fail it. Weakening or removing needs a task-grounded reason: it conflicts with the task or another criterion, asks for information the task does not give, or fails equally good alternative approaches.
+10. Criteria never mention this review, the places, answers or scores.
+
+Questions: Group the criteria under 3-7 questions. Each question names an issue a domain expert would check in an answer to this task, phrased as a question (for example "Under what conditions can the year-1 adjustment go to goodwill?"). A question must not reveal the expected content: it names the issue, not the answer, and it must not quote or paraphrase the assertions under it. Penalty criteria go under the question about the issue where the error would occur. A new criterion goes under an existing question (give its id, such as "q2") or under a new question (give the question text). For rewrite, reweight, split and merge, leave "question" empty to keep the target's question.
+
+Reply with one JSON object only:
+{"modifications": [{"source": "<place id such as P2, or review>", "operation": "add|rewrite|reweight|remove|split|merge", "targets": ["c3"], "new_criteria": [{"question": "<q2, a new question, or empty>", "name": "<short label>", "assertion": "<the atomic assertion about the response>", "weight": <integer -10..10, not 0>}], "reason": "<the problem and its task basis>", "expected_effect": "<which answers' judgments on which criteria should change, and how>"}]}
+targets: the current criterion ids that the modification replaces or deletes ([] for add, two ids for merge). new_criteria: none for remove; one for add, rewrite, reweight and merge; two for split. For reweight give the full criterion with the new weight.
+At most 8 modifications.

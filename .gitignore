@@ -1,0 +1,49 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+*.egg
+dist/
+build/
+.eggs/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+.claude/
+
+# OS
+.DS_Store
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Secrets
+.env
+.env.*
+!.env.example
+secrets.yaml
+
+# Logs & outputs
+*.log
+*.jsonl
+output*/
+outputs*/
+outputs_*/
+
+# Task files built by scripts/build_benchmark_tasks.py, run outputs, and the download cache
+tasks/
+runs/
+eval_runs/
+.cache/

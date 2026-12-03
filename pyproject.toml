@@ -1,0 +1,85 @@
+[build-system]
+requires = ["setuptools>=42", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "biscuit"
+version = "1.0.0"
+description = "BISCUIT: rubric and answer co-evolution for test-time search on open-ended tasks, built on SkyDiscover"
+readme = "README.md"
+requires-python = ">=3.10, <3.14"
+license = {text = "Apache-2.0"}
+dependencies = [
+    "openai>=1.0.0",
+    "pyyaml>=6.0",
+    "tqdm>=4.64.0",
+    "numpy>=1.22.0",
+    "python-dotenv>=1.2.1",
+    "httpx>=0.28.1",
+]
+
+[project.optional-dependencies]
+build = [
+    "pyarrow>=14",  # scripts/build_benchmark_tasks.py reads PRBench parquet files
+]
+external = [
+    "openevolve",
+    "gepa[full]",
+    "litellm>=1.81",  # gepa[full] needs litellm, but uv override-dependencies strips the [full] extra
+]
+dev = [
+    "pytest>=7.0.0",
+    "pytest-asyncio>=0.21.0",
+]
+
+[tool.uv]
+override-dependencies = ["httpx>=0.28.1", "gepa>=0.0.26"]
+
+[tool.uv.sources]
+openevolve = { git = "https://github.com/algorithmicsuperintelligence/openevolve.git", branch = "main" }
+gepa = { git = "https://github.com/gepa-ai/gepa.git", branch = "main" }
+
+[tool.black]
+line-length = 100
+target-version = ['py310']
+include = '\.pyi?$'
+
+[tool.isort]
+profile = "black"
+line_length = 100
+
+[tool.mypy]
+python_version = "3.10"
+warn_return_any = true
+warn_unused_configs = true
+disallow_untyped_defs = true
+disallow_incomplete_defs = true
+
+[project.scripts]
+biscuit = "biscuit.__main__:cli"
+skydiscover-run = "skydiscover.cli:main"
+skydiscover-viewer = "skydiscover.extras.monitor.viewer:main"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+markers = [
+    "slow: marks tests as slow (deselect with '-m \"not slow\"')",
+    "integration: marks tests as integration tests requiring external services"
+]
+addopts = "--strict-markers"
+
+[tool.setuptools.packages.find]
+include = ["biscuit*", "skydiscover*"]
+
+[tool.setuptools.package-data]
+biscuit = ["default_config.yaml", "templates/*/*.txt"]
+skydiscover = [
+    "rubric_evolve/prompts/*.txt",
+    "rubric_evolve/prompts/*.json",
+    "llm/tool_schemas/*.json",
+    "context_builder/*/templates/*.txt",
+    "search/evox/config/*.yaml",
+    "search/evox/config/*.txt",
+    "extras/external/defaults/*.yaml",
+    "extras/monitor/dashboard.html",
+]

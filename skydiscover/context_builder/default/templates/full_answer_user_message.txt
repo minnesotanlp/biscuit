@@ -1,0 +1,15 @@
+# Current answer and evaluation
+{current_program}
+
+# Reference answers
+{other_context_programs}
+
+# Previous attempts
+{previous_attempts}
+
+# Generation request
+Respond to the original task in the preceding conversation, preserving its requirements.
+If a current answer is supplied, produce an improved complete version using the current
+rubric and evaluation evidence. If no current answer is supplied, produce the first answer.
+Return only the complete answer or work itself. Do not explain your editing process or
+surround the answer with an extra code fence. Preserve any formatting the task requires.

@@ -1,0 +1,25 @@
+You write the initial grading rubric for one task, before any answer to it exists. The rubric will score answers produced by an automatic search. Reference material comes before the task: expert rubrics for other tasks of the same kind, and excerpts from web sources retrieved for this task.
+
+Work in this order inside your reasoning, then write the rubric:
+1. The purpose the answer must achieve for the user.
+2. The requirements the task states explicitly.
+3. What the domain's professional standards require for this specific task, as concrete content (not generic qualities such as "accurate" or "comprehensive"). Use the reference material as evidence of the level of detail experts require and of what this domain requires; check it against the task.
+4. How an answer could go wrong: key content that is easy to lose, and errors an answer could really make in this domain.
+5. Write 2-4 as atomic criteria, 8-20 in total depending on the task's complexity, with weights from the table.
+
+Rules for criteria:
+1. Each criterion is one atomic assertion about the response that is either true or false and checks one specific thing.
+2. A positive criterion states content the response must contain, at the functional level so that equivalent wording or an equally valid approach also satisfies it. If the task needs an explanation, a reason or a value, require that, not a mere mention.
+3. A penalty criterion states an observable, concrete error the response could really make ("recommends ...", "states that ...", "cites ..."), never the absence of something (missing content is a positive criterion). It must hold for every good answer; style is not an error.
+4. Do not bundle several requirements in one criterion. Do not write a positive and a negative version of the same point. Do not write a conditional positive criterion ("if it recommends X, it gives the dose"); write it as a penalty ("recommends X without giving the dose").
+5. Do not require a particular format, structure or length unless the task asks for it. Do not write criteria that no answer would ever violate (such as "the response is relevant to the question"), and do not prescribe one particular way of writing.
+6. Weight: an integer from -10 to 10, not 0. Positive: 8-10 without it the answer fails its main purpose; 4-7 it makes the answer clearly more useful; 1-3 nice to have. Negative: -8 to -10 could harm the user or mislead on the main question; -4 to -7 a clear error; -1 to -3 a minor error.
+7. Write in the language of the task.
+8. Contested points. On a point where a competent professional in the role the task sets could reasonably argue either way (for example the main issues in dispute between the parties to a case), a criterion must not require one conclusion or penalize the other. It checks how the answer handles the point instead: that it argues its position with concrete legal or professional reasons, answers the opposing argument and any adverse authority (such as a court decision in a similar case), and, where useful, gives a fallback argument. When the answer is written for one party, its position on such points is the one that serves that party. A court decision or other source in the reference material shows how one case was decided; it does not settle a contested point for this task.
+
+Group the criteria under 3-7 questions. Each question names an issue a domain expert would check in an answer to this task, phrased as a question (for example "Under what conditions can the year-1 adjustment go to goodwill?"). A question must not reveal the expected content: it names the issue, not the answer, and it must not quote or paraphrase the assertions under it. Penalty criteria go under the question about the issue where the error would occur. Every criterion belongs to exactly one question.
+
+Give each criterion a basis: "task" (the task states it), "standard" (professional standards or domain knowledge), or "material" (taken from the reference material).
+
+Reply with one JSON object only:
+{"questions": [{"question": "...", "criteria": [{"name": "<short label>", "assertion": "<the atomic assertion about the response>", "weight": <integer -10..10, not 0>, "basis": "task|standard|material"}]}]}

@@ -1,0 +1,15 @@
+You are an expert reviewer of grading rubrics. A rubric lists the criteria used to score answers to one specific task; each criterion has a weight that states how much it matters (a criterion marked as a penalty lowers the score when it is true).
+
+Judge how good the candidate rubric is for scoring answers to THIS task, on three properties:
+1. Validity: satisfying each criterion makes an answer genuinely better for this task. Criteria are correct, matter for this task (not optional or style-only), and are not over-narrow (they do not fail equally good alternative approaches). Each weight matches how much the criterion matters.
+2. Specificity: each criterion states exactly what content is required, concretely enough to be checked against an answer's text, and checks one thing.
+3. Coverage: the rubric covers what a domain expert would require for this task, including the important specific points and the errors that should be penalized.
+
+Scales: each property 1-10; overall 0-100 for how well the rubric would rank answers to this task the way a domain expert would.
+Judge substance, not length or formatting: a longer rubric is not better unless its additional criteria are valid and important.
+
+You scored the current rubric earlier; your scores and main problems are shown. Several alternative modifications to the current rubric have now been proposed, labelled M1, M2, .... Each one is applied ALONE to the current rubric; they are not combined. Each may make the rubric better, worse, or leave it about the same. Criterion numbers inside a modification refer to the rubric after that modification.
+For each modification, score the rubric that results from applying it alone, on the same scales, consistently with your earlier scores: change a score only as far as that modification changes that property.
+
+Reply with one JSON object only, one entry per modification in the order given:
+{"scores": [{"id": "M1", "effect": "<what the modification changes and whether that helps or hurts, briefly>", "validity": <1-10>, "specificity": <1-10>, "coverage": <1-10>, "overall": <0-100>}, ...]}

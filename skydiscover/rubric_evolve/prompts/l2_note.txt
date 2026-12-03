@@ -1,0 +1,1 @@
+(the generator did not see the criterion text: it saw the question this criterion belongs to, and how many of that question's requirements its parent met)

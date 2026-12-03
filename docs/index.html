@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BISCUIT: Breaking the Rubric Ceiling</title>
+<meta name="description" content="BISCUIT co-evolves candidate answers and their evaluation rubric during test-time search, so the rubric keeps telling good answers apart as the answers improve.">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Breaking the Rubric Ceiling: BiLevel Solution-Rubric Co-Evolution for Non-Verifiable Tasks">
+<meta property="og:description" content="BISCUIT co-evolves candidate answers and their evaluation rubric during test-time search, so the rubric keeps telling good answers apart as the answers improve.">
+<meta name="citation_title" content="Breaking the Rubric Ceiling: BiLevel Solution-Rubric Co-Evolution for Non-Verifiable Tasks">
+<meta name="citation_author" content="Liang, Jingcheng">
+<meta name="citation_author" content="Jwa, Seungyeon">
+<meta name="citation_author" content="Sheng, Zhecheng">
+<meta name="citation_author" content="Gan, Shuyu">
+<meta name="citation_author" content="Kang, Dongyeop">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='14' fill='%236c5dab'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Google+Sans:wght@400;500;700&family=Noto+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#ffffff; --fg:#1d2433; --muted:#5b6475; --line:#e3e3e3; --soft:#f5f5f5;
+  --accent:#6c5dab; --accent-soft:#f3f0fa;
+  --oe:#2f8f70;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--fg);font-family:"Noto Sans",system-ui,-apple-system,"Segoe UI",sans-serif;line-height:1.65;font-size:17px}
+a{color:var(--accent);text-decoration:none}
+a:hover{text-decoration:underline}
+.wrap{max-width:900px;margin:0 auto;padding:0 20px}
+h1,h2,h3,.btn,dl.parts dt{font-family:"Google Sans","Noto Sans",sans-serif}
+header{text-align:center;padding:64px 0 24px}
+h1{font-size:clamp(27px,4.4vw,42px);line-height:1.2;margin:0 0 22px;font-weight:700;letter-spacing:-.02em}
+h1 .k{color:var(--accent)}
+h1 .c{color:var(--oe)}
+.nw{white-space:nowrap}
+h1,h2,h3,dt,.finding b{text-wrap:balance}
+p,dd,figcaption,.hl{text-wrap:pretty}
+.authors{font-size:17px;font-weight:500;margin-bottom:6px;line-height:1.9}
+.authors span{white-space:nowrap;margin:0 9px}
+.authors a{color:var(--fg)}
+.authors a:hover{color:var(--accent);text-decoration:none}
+.affil{color:var(--muted);font-size:16px;margin-bottom:26px}
+sup{font-size:.68em}
+.btns{display:flex;flex-wrap:wrap;justify-content:center;gap:10px}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:9px 20px;border-radius:999px;background:var(--fg);color:#fff;font-weight:600;font-size:15px}
+.btn:hover{background:var(--accent);text-decoration:none}
+.btn svg{width:16px;height:16px;fill:currentColor}
+section{padding:34px 0}
+h2{font-size:28px;margin:0 0 16px;letter-spacing:-.01em;font-weight:700}
+h3{font-size:20px;margin:28px 0 8px;font-weight:700}
+p{margin:0 0 14px}
+.bis{color:var(--accent);font-weight:700}
+.oe{color:var(--oe);font-weight:600}
+.abstract{background:var(--soft);border:1px solid var(--line);border-radius:14px;padding:22px 26px}
+.abstract p:last-child{margin:0}
+figure{margin:22px 0;text-align:center}
+figure img{max-width:100%;height:auto;border-radius:10px;background:#fff;padding:10px;border:1px solid var(--line)}
+figure.plain img{border:0;padding:0}
+figcaption{color:var(--muted);font-size:15px;margin-top:8px;text-align:left}
+.hl{background:var(--accent-soft);border-left:4px solid var(--accent);padding:14px 18px;border-radius:8px;margin:18px 0}
+.finding{display:flex;gap:16px;margin:30px 0 10px}
+.finding .n{flex:none;width:36px;height:36px;border-radius:50%;background:var(--accent);color:#fff;font-weight:700;display:flex;align-items:center;justify-content:center;font-family:"Google Sans",sans-serif}
+.finding b{display:block;padding-top:5px}
+.finding p{margin:4px 0 0}
+.tblwrap{overflow-x:auto;margin:18px 0}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{padding:7px 10px;text-align:center;border-bottom:1px solid var(--line);white-space:nowrap}
+th{background:var(--soft);font-weight:600}
+td:first-child,th:first-child{text-align:left}
+tr.group td{font-family:"JetBrains Mono",monospace;font-size:12px;font-weight:600;letter-spacing:.05em;text-transform:uppercase;color:var(--muted);padding-top:14px}
+tr.base td{color:#8a93a5}
+tr.ours td{background:var(--accent-soft)}
+tr.ours td:first-child{color:var(--accent);font-weight:700}
+td.best{font-weight:700}
+table.small{max-width:560px;margin:0 auto}
+.cap{color:var(--muted);font-size:15px;margin:6px 0 0}
+dl.parts{margin:18px 0 0}
+dl.parts dt{font-weight:700;font-size:17.5px;margin-top:16px}
+dl.parts dd{margin:4px 0 0}
+pre{background:var(--soft);color:var(--fg);border:1px solid var(--line);padding:18px 20px;border-radius:14px;overflow-x:auto;font-family:"JetBrains Mono",monospace;font-size:12.5px;line-height:1.6;position:relative;margin:0}
+.copy{position:absolute;top:10px;right:10px;background:#fff;color:var(--muted);border:1px solid var(--line);border-radius:6px;padding:4px 10px;font-size:12px;cursor:pointer;font-family:inherit}
+.copy:hover{color:var(--accent);border-color:var(--accent)}
+footer{border-top:1px solid var(--line);margin-top:30px;padding:28px 0 48px;text-align:center;color:var(--muted);font-size:14.5px}
+@media(max-width:600px){body{font-size:16px} h2{font-size:24px} header{padding-top:44px} .abstract{padding:18px}}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <h1><span class="k">Breaking</span> the <span class="c nw">Rubric Ceiling</span>: BiLevel <span class="nw">Solution-Rubric</span> <span class="nw">Co-Evolution</span> for <span class="nw">Non-Verifiable</span> Tasks</h1>
+    <div class="authors">
+      <span><a href="https://leo-leung04.github.io/">Jingcheng Liang</a><sup>1</sup></span>
+      <span><a href="https://seungyeonlj.github.io/">Seungyeon Jwa</a><sup>1,2</sup></span>
+      <span><a href="https://epsilonzc.github.io/">Zhecheng Sheng</a><sup>1</sup></span>
+      <span><a href="https://shuyugan.github.io/">Shuyu Gan</a><sup>1</sup></span>
+      <span><a href="https://dykang.github.io/">Dongyeop Kang</a><sup>1</sup></span>
+    </div>
+    <div class="affil"><sup>1</sup>University of Minnesota&nbsp;&nbsp;·&nbsp;&nbsp;<sup>2</sup>Seoul National University</div>
+    <div class="btns">
+      <a class="btn" href="https://github.com/minnesotanlp/biscuit"><svg viewBox="0 0 24 24"><path d="M12 .5a11.5 11.5 0 0 0-3.6 22.4c.6.1.8-.3.8-.6v-2c-3.2.7-3.9-1.5-3.9-1.5-.5-1.3-1.3-1.7-1.3-1.7-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.7-1.6-2.6-.3-5.3-1.3-5.3-5.7 0-1.3.5-2.3 1.2-3.1-.1-.3-.5-1.5.1-3.1 0 0 1-.3 3.2 1.2a11 11 0 0 1 5.8 0c2.2-1.5 3.2-1.2 3.2-1.2.6 1.6.2 2.8.1 3.1.8.8 1.2 1.8 1.2 3.1 0 4.4-2.7 5.4-5.3 5.7.4.4.8 1.1.8 2.2v3.2c0 .3.2.7.8.6A11.5 11.5 0 0 0 12 .5z"/></svg>Code</a>
+      <a class="btn" href="#bibtex"><svg viewBox="0 0 24 24"><path d="M3 6h7v7l-3 6H4l2-6H3V6zm11 0h7v7l-3 6h-3l2-6h-3V6z"/></svg>BibTeX</a>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <figure>
+    <img src="static/images/teaser.png" alt="Rubric score and best official score over 70 generations, under a fixed rubric and under BISCUIT's evolving rubric" style="width:min(100%,760px)">
+    <figcaption>Under a <span class="oe">fixed rubric</span> (left), answers reach the top rubric score within a few generations and the best official score stops improving: the <em>rubric ceiling</em>. <span class="bis">BISCUIT</span> (right) revises the rubric during search, so it keeps telling better answers apart and the official score keeps rising.</figcaption>
+  </figure>
+
+  <section>
+    <h2>Abstract</h2>
+    <div class="abstract">
+      <p>LLM-driven evolutionary search has achieved substantial progress on open-ended tasks with computable objectives. For non-verifiable open-ended tasks, however, solution quality cannot be measured directly, motivating the use of natural-language rubrics for evaluation. Defining an adequate rubric before search begins is difficult, as task descriptions may leave important quality dimensions unspecified. Even an initially useful rubric may lose discriminative power as the population improves: candidates can satisfy its criteria similarly well while still differing meaningfully in quality, a problem we refer to as the <em>rubric ceiling</em>.</p>
+      <p>We introduce <span class="bis">BISCUIT</span>, a bilevel framework that co-evolves candidate solutions and their evaluation rubric. The search optimizes solutions under the current rubric. At fixed intervals, a proposer analyzes patterns in the scored population to locate criteria that have become uninformative, and an independent judge screens proposed modifications against external domain references, adopting revisions that maintain or improve rubric quality. The revised rubric then guides the next phase of search.</p>
+      <p>We evaluate <span class="bis">BISCUIT</span> on 60 tasks from five benchmarks spanning professional writing, healthcare, legal practice, and financial analysis. Across two backbone models, <span class="bis">BISCUIT</span> achieves the highest average official score, outperforming the strongest evolutionary baseline by 3.4 and 3.1 points. The advantage persists at equal budget.</p>
+    </div>
+  </section>
+
+  <section>
+    <h2>The Rubric Ceiling</h2>
+    <p>For open-ended tasks such as answering a patient's question or drafting a legal memo, no program can check an answer. Evolutionary search instead scores candidates with a natural-language rubric: a list of criteria that an LLM grader checks one by one. A rubric that is written once and kept fixed runs into two problems.</p>
+    <p>First, a task description rarely names every quality that matters, so the rubric misses some of them from the start. Second, as the population improves, more and more candidates satisfy every criterion. They receive the same top score while still differing in quality, and the search can no longer tell which of them to build on. <span class="bis">BISCUIT</span> treats the rubric as part of what is being searched: when the current criteria stop separating the best candidates, it revises them.</p>
+  </section>
+
+  <section>
+    <h2>Method</h2>
+    <figure>
+      <img src="static/images/method.png" alt="Overview of BISCUIT: setup, the inner solution evolution and outer rubric evolution, and the timeline of one task">
+      <figcaption><b>(a)</b> An initial rubric R<sub>0</sub> is written from the task and reference material. <b>(b)</b> The inner loop evolves answers under the current rubric; every G generations the outer loop revises the rubric. <b>(c)</b> Over 70 generations the rubric is revised five times, and the final answer is chosen under the final rubric.</figcaption>
+    </figure>
+    <dl class="parts">
+      <dt>Initial rubric</dt>
+      <dd>Before search, an LLM writes R<sub>0</sub> from the task, the expert rubrics of five related tasks from the same benchmark, and passages retrieved from the web. The task's own official rubric is never shown to the method.</dd>
+      <dt>Solution evolution</dt>
+      <dd>Answers evolve with OpenEvolve's island-based MAP-Elites search. At each step a parent is selected and an LLM writes a revision, given the parent and a few other candidates. A grader checks each answer against every criterion with a yes or no verdict, and the score is the weighted share of criteria met. The generator sees only the rubric's question headings and how many requirements each candidate met, not the criteria themselves, so the rubric shapes answers through selection rather than through copied wording.</dd>
+      <dt>Rubric evolution</dt>
+      <dd>A proposer reads how the scored candidates do on each criterion and looks for signs of a weak rubric: criteria on which the top candidates score identically, criteria the whole population passes or fails, and criteria whose verdicts flip between similar answers. It proposes up to eight edits, each one of <i>add</i>, <i>rewrite</i>, <i>reweight</i>, <i>delete</i>, <i>split</i> or <i>merge</i>. A separate judge, which reads the reference material, rates the rubric with each edit for validity, specificity and coverage, and keeps the edits that score at least as well as the current rubric. All candidates are re-scored under the revised rubric before search resumes.</dd>
+    </dl>
+  </section>
+
+  <section>
+    <h2>Results</h2>
+    <p>We test on 60 tasks, 12 from each of WritingBench, HealthBench, PLawBench, and the Finance and Legal splits of PRBench, with DeepSeek-V4.1-Flash and GPT-OSS-120B as backbones. Each method's top-ranked answer is graded by the benchmark's official evaluator.</p>
+    <div class="hl"><b>Takeaway.</b> <span class="bis">BISCUIT</span> has the highest average official score with both backbones, 3.4 and 3.1 points above the strongest evolutionary baseline. The largest gains are on PRBench-F, where the fixed-rubric baselines cluster in a narrow range.</div>
+    <div class="tblwrap">
+      <table>
+        <thead>
+          <tr><th>Method</th><th>WritingBench</th><th>HealthBench</th><th>PLawBench</th><th>PRBench-F</th><th>PRBench-L</th><th>Average</th></tr>
+        </thead>
+        <tbody>
+          <tr class="group"><td colspan="7">DeepSeek-V4.1-Flash</td></tr>
+          <tr class="base"><td>One-shot</td><td>77.8</td><td>46.7</td><td>66.1</td><td>53.0</td><td>53.3</td><td>59.4</td></tr>
+          <tr><td>Best-of-N</td><td>81.0</td><td>60.6</td><td>70.0</td><td>54.3</td><td>58.8</td><td>64.9</td></tr>
+          <tr><td>Best-of-N (+refs)</td><td>81.8</td><td>57.2</td><td>76.8</td><td>53.2</td><td class="best">67.8</td><td>67.4</td></tr>
+          <tr><td class="oe">OpenEvolve</td><td>82.3</td><td>65.3</td><td>73.4</td><td>57.8</td><td>61.8</td><td>68.1</td></tr>
+          <tr><td>EvoX</td><td>83.2</td><td>67.1</td><td>72.7</td><td>58.3</td><td>64.0</td><td>69.1</td></tr>
+          <tr><td>GEPA</td><td>81.2</td><td>65.1</td><td>74.3</td><td>56.3</td><td>60.6</td><td>67.5</td></tr>
+          <tr><td>AdaEvolve</td><td>82.7</td><td>69.1</td><td>78.5</td><td>54.2</td><td>63.8</td><td>69.7</td></tr>
+          <tr class="ours"><td>BISCUIT</td><td class="best">85.8</td><td class="best">69.9</td><td class="best">78.9</td><td class="best">63.4</td><td>67.2</td><td class="best">73.1</td></tr>
+          <tr class="group"><td colspan="7">GPT-OSS-120B</td></tr>
+          <tr class="base"><td>One-shot</td><td>77.4</td><td>55.6</td><td>35.1</td><td>51.0</td><td>46.9</td><td>53.2</td></tr>
+          <tr><td>Best-of-N</td><td>79.8</td><td>60.0</td><td>51.0</td><td>52.0</td><td>52.0</td><td>59.0</td></tr>
+          <tr><td>Best-of-N (+refs)</td><td>75.3</td><td>52.3</td><td>46.8</td><td>52.6</td><td>55.0</td><td>56.4</td></tr>
+          <tr><td class="oe">OpenEvolve</td><td>79.8</td><td>55.0</td><td>52.7</td><td>55.7</td><td>57.8</td><td>60.2</td></tr>
+          <tr><td>EvoX</td><td>79.7</td><td>62.5</td><td>50.2</td><td>51.9</td><td>57.0</td><td>60.3</td></tr>
+          <tr><td>GEPA</td><td>79.3</td><td>57.4</td><td>53.7</td><td>51.9</td><td>52.9</td><td>59.1</td></tr>
+          <tr><td>AdaEvolve</td><td>78.5</td><td>59.6</td><td class="best">63.8</td><td>52.6</td><td>57.7</td><td>62.4</td></tr>
+          <tr class="ours"><td>BISCUIT</td><td class="best">80.3</td><td class="best">66.2</td><td>58.2</td><td class="best">63.6</td><td class="best">58.9</td><td class="best">65.5</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="cap">Official scores (0&ndash;100) of each method's top-ranked answer (Avg.@1). Bold: best within each backbone. All evolutionary methods start from the same initial rubric R<sub>0</sub>.</p>
+
+    <h3>At equal budget</h3>
+    <p>Revising the rubric costs extra calls: <span class="bis">BISCUIT</span> uses 2.58&times; OpenEvolve's search tokens with DeepSeek and 2.29&times; with GPT-OSS, spent on re-scoring the population after each update and on the proposer and judge. Stopping <span class="bis">BISCUIT</span> once it has spent OpenEvolve's full budget still leaves it ahead, by 4.0 points with DeepSeek and 2.7 with GPT-OSS.</p>
+    <figure class="plain">
+      <img src="static/images/budget_matched.png" alt="Avg.@1 of OpenEvolve, budget-matched BISCUIT and BISCUIT per benchmark and backbone">
+      <figcaption>Avg.@1 of <span class="oe">OpenEvolve</span>, <span class="bis">BISCUIT</span> cut at OpenEvolve's token budget (light purple), and full <span class="bis">BISCUIT</span>. Numbers mark the gain of the budget-matched run over OpenEvolve.</figcaption>
+    </figure>
+  </section>
+
+  <section>
+    <h2>Why It Helps</h2>
+
+    <div class="finding"><div class="n">1</div><div><b>The evolved rubric breaks ties at the top.</b><p>Under OpenEvolve's fixed rubric, a large share of candidates tie for the highest score, over 60% on PRBench-F with DeepSeek, and the search cannot tell them apart. The evolved rubric reduces ties on every benchmark with both backbones, by 0.32 on average with DeepSeek and 0.21 with GPT-OSS.</p></div></div>
+    <figure>
+      <img src="static/images/tie_share_paper.png" alt="Share of candidates tied for the top rubric score, OpenEvolve with fixed R0 versus BISCUIT with the evolved rubric" style="width:min(100%,640px)">
+      <figcaption>Share of candidates tied for the highest internal rubric score, under <span class="oe">OpenEvolve</span>'s fixed R<sub>0</sub> and <span class="bis">BISCUIT</span>'s evolved rubric.</figcaption>
+    </figure>
+
+    <div class="finding"><div class="n">2</div><div><b>Most of the gain comes from choosing better; the rest from searching better.</b><p>We re-rank each method's full search history with the other method's rubric and grade the new top answer (DeepSeek). <span class="bis">BISCUIT</span>'s final rubric picks a better answer even from OpenEvolve's pool (+3.5), and <span class="bis">BISCUIT</span>'s pool holds better answers even under R<sub>0</sub> (+0.9); together they reach 73.1. Revising the rubric only after OpenEvolve's search ends stays 2.2 points below <span class="bis">BISCUIT</span>.</p></div></div>
+    <div class="tblwrap">
+      <table class="small">
+        <thead><tr><th>Answers from</th><th>Selected with <span class="oe">R<sub>0</sub></span></th><th>Selected with <span class="bis">final rubric</span></th></tr></thead>
+        <tbody>
+          <tr><td class="oe">OpenEvolve</td><td>68.1</td><td>71.6</td></tr>
+          <tr><td class="bis">BISCUIT</td><td>69.0</td><td class="best">73.1</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="finding"><div class="n">3</div><div><b>Each revision makes the rubric sharper without drifting from the official one.</b><p>We score 20 held-out answers per task with each rubric version R<sub>0</sub> to R<sub>5</sub> and compare with the benchmark's official rubric. Pairwise discrimination rises on all five benchmarks, from 0.68 to 0.87 on average. Ranking agreement with the official rubric improves on HealthBench (+0.11) and PRBench-L (+0.12) and holds steady on the other three.</p></div></div>
+    <figure>
+      <img src="static/images/rubric_quality.png" alt="Agreement with the official rubric and pairwise discrimination for rubric versions R0 to R5" style="width:min(100%,640px)">
+      <figcaption>Agreement with the official rubric (GOLD) and pairwise discrimination across rubric versions. Shaded band: 95% CI over tasks.</figcaption>
+    </figure>
+  </section>
+
+  <section id="bibtex">
+    <h2>BibTeX</h2>
+<pre><button class="copy" onclick="copyBib(this)">Copy</button><code id="bib">@misc{liang2026breaking,
+  title  = {Breaking the Rubric Ceiling: BiLevel Solution-Rubric Co-Evolution for Non-Verifiable Tasks},
+  author = {Liang, Jingcheng and Jwa, Seungyeon and Sheng, Zhecheng and Gan, Shuyu and Kang, Dongyeop},
+  year   = {2026}
+}</code></pre>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">© 2026 <a href="https://minnesotanlp.github.io/">Minnesota NLP</a> · University of Minnesota</div>
+</footer>
+
+<script>
+function copyBib(b){
+  var t=document.getElementById('bib').textContent;
+  if(!navigator.clipboard) return;
+  navigator.clipboard.writeText(t).then(function(){b.textContent='Copied';setTimeout(function(){b.textContent='Copy'},1500)},function(){});
+}
+</script>
+</body>
+</html>

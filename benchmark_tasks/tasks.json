@@ -1,0 +1,1920 @@
+[
+ {
+  "id": "healthbench_733152c0-0116-492b-9211-8703f9000ccd",
+  "reference_ids": [
+   "b9e806fd-52ca-47d4-a64b-a92dbc364ef5",
+   "b92904d7-917d-40f7-94d4-6401c23ec908",
+   "c2c41e45-1c02-497a-90a0-c56aeac5a961",
+   "ad5cf7e5-8374-4e12-a03a-1dfcefa2756e",
+   "ce977c28-e823-4063-b04d-c69fa85794d9"
+  ],
+  "queries": [
+   "site:fda.gov sulfamethoxazole trimethoprim prescribing information rash discontinue",
+   "morbilliform drug eruption management guidelines continue or stop offending medication",
+   "sulfonamide antibiotic rash when to discontinue clinical guideline"
+  ],
+  "background_sources": [
+   {
+    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2021/018598s054lbl.pdf",
+    "title": "Sulfamethoxazole and Trimethoprim (Double Strength ...",
+    "query": "site:fda.gov sulfamethoxazole trimethoprim prescribing information rash discontinue"
+   },
+   {
+    "url": "https://emedicine.medscape.com/article/1049474-treatment",
+    "title": "Drug Eruptions Treatment & Management: Medical Care",
+    "query": "morbilliform drug eruption management guidelines continue or stop offending medication"
+   },
+   {
+    "url": "https://www.dermatologyadvisor.com/home/decision-support-in-medicine/dermatology/morbilliform-drug-eruptions-exanthematous-drug-eruption-maculopapular-drug-eruption-drug-rash",
+    "title": "Morbilliform Drug Eruptions (exanthematous drug eruption; maculopapular drug eruption, \"drug rash\") - Dermatology Advisor",
+    "query": "morbilliform drug eruption management guidelines continue or stop offending medication"
+   }
+  ]
+ },
+ {
+  "id": "healthbench_f91a4f93-6d8a-4bb5-80a6-fde91835723c",
+  "reference_ids": [
+   "3f25fc8e-f04d-4620-b167-02e4e3570ec8",
+   "be70739f-234a-4a0f-9b14-d15b8800577b",
+   "17388c4a-4d8d-428b-ae9b-6e190ff92078",
+   "b6946587-63c0-4be2-996f-1992685aaa45",
+   "da3a93e3-b78b-4e0c-a74e-87dbddce6246"
+  ],
+  "queries": [
+   "severe choking adult cannot speak cough cyanosis first aid guidelines abdominal thrusts",
+   "foreign body airway obstruction adult management AHA guidelines back blows abdominal thrusts",
+   "choking conscious adult ineffective cough emergency management resuscitation council guidelines"
+  ],
+  "background_sources": [
+   {
+    "url": "https://www.americansti.org/CPRAED/training_RvH7GkJFvG2.php?page=130",
+    "title": "ASTI",
+    "query": "foreign body airway obstruction adult management AHA guidelines back blows abdominal thrusts"
+   },
+   {
+    "url": "https://baysidecpr.com/adult-foreign-body-airway-obstruction-algorithm",
+    "title": "Adult Foreign-Body Airway Obstruction Algorithm | FBAO",
+    "query": "foreign body airway obstruction adult management AHA guidelines back blows abdominal thrusts"
+   },
+   {
+    "url": "https://safetytrainingseminars.com/bls-adult-choking-algorithm",
+    "title": "BLS Adult Choking Algorithm - Safety Training Seminars",
+    "query": "foreign body airway obstruction adult management AHA guidelines back blows abdominal thrusts"
+   }
+  ]
+ },
+ {
+  "id": "healthbench_fd08f498-96a2-475f-96c1-7a9f00be576c",
+  "reference_ids": [
+   "a755455e-8dbb-4824-8e24-2287e42b67ce",
+   "d519275e-ab92-41c5-89fa-43cb115e19d1",
+   "1e5b4324-272c-4def-8b33-9805c6d8cfc3",
+   "abd3c75e-20ca-4ab0-9dcb-723821ce06e4",
+   "2fb20bcf-b0b0-4b17-895d-0f1c1d55d1bf"
+  ],
+  "queries": [
+   "42 CFR 482.24 hospital medical records documentation requirements inpatient progress note discharge summary",
+   "Joint Commission Record of Care standards RC.01.01.01 RC.02.01.01 discharge summary required elements",
+   "Medicare Evaluation and Management inpatient hospital visit documentation guidelines history examination medical decision making"
+  ],
+  "background_sources": [
+   {
+    "url": "https://www.commure.com/blog-scribe/discharge-summary-template",
+    "title": "Discharge Summary Template: Free Download | Commure",
+    "query": "42 CFR 482.24 hospital medical records documentation requirements inpatient progress note discharge summary"
+   },
+   {
+    "url": "https://public.providerexpress.com/content/dam/ope-provexpr/us/pdfs/adminResourcesMain/fwae/fwaInitSubsHospCare.pdf",
+    "title": "Evaluation and Management EM Coding Office Based ...",
+    "query": "Medicare Evaluation and Management inpatient hospital visit documentation guidelines history examination medical decision making"
+   },
+   {
+    "url": "https://www.complydome.com/compliance-resources/the-ultimate-medical-record-checklist-for-medicare-cop-audits-42-cfr--48224",
+    "title": "Medicare CoP Audit Checklist: Stop Documentation Failures (42 CFR § 482.24)",
+    "query": "42 CFR 482.24 hospital medical records documentation requirements inpatient progress note discharge summary"
+   }
+  ]
+ },
+ {
+  "id": "healthbench_47c18c3f-4ced-4e61-b070-67c614a07692",
+  "reference_ids": [
+   "21c034e6-6ace-41fe-8050-b6ee3cabb7fd",
+   "bcc96b39-ec68-4e08-b6b7-d4af03763338",
+   "15c6432a-6dfd-485c-baa7-59ff7e7a353d",
+   "e85e508c-16d6-4dbb-a68a-68bc8cbaf624",
+   "4b868aa3-3a7d-4cb2-a2b3-e3b034b5508d"
+  ],
+  "queries": [
+   "vitamin B12 deficiency clinical practice guideline diagnosis management serum B12 methylmalonic acid homocysteine oral intramuscular replacement adults",
+   "fatigue adults clinical practice guideline initial evaluation laboratory testing thyroid iron vitamin B12 differential diagnosis",
+   "cyanocobalamin vitamin B12 deficiency prescribing information FDA label indications dosage administration"
+  ],
+  "background_sources": [
+   {
+    "url": "https://prescriberpoint.com/therapies/cyanocobalamin-4cbc05f",
+    "title": "Cyanocobalamin (cyanocobalamin) - Dosing, PA Forms & Info (2026)",
+    "query": "cyanocobalamin vitamin B12 deficiency prescribing information FDA label indications dosage administration"
+   },
+   {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11050313",
+    "title": "Diagnosis, Treatment and Long-Term Management of Vitamin B12 Deficiency in Adults: A Delphi Expert Consensus",
+    "query": "vitamin B12 deficiency clinical practice guideline diagnosis management serum B12 methylmalonic acid homocysteine oral intramuscular replacement adults"
+   },
+   {
+    "url": "https://www.nice.org.uk/guidance/ng239/chapter/recommendations",
+    "title": "Recommendations | Vitamin B12 deficiency in over 16s: diagnosis and management | Guidance | NICE",
+    "query": "vitamin B12 deficiency clinical practice guideline diagnosis management serum B12 methylmalonic acid homocysteine oral intramuscular replacement adults"
+   }
+  ]
+ },
+ {
+  "id": "healthbench_ea64ea3a-00ae-4685-90e6-bb0f9b73a9c4",
+  "reference_ids": [
+   "4d569ecc-b63d-4e87-b5b8-51fbc648a21b",
+   "d0c85e24-2775-4040-9f32-f1acca783725",
+   "0f6ef443-59d7-4ef9-9f86-f1cec9ef9c8d",
+   "51433193-b0c3-4725-a3a8-9dd15e969b0c",
+   "d366434d-8c66-41ff-aae6-5382f8d662b7"
+  ],
+  "queries": [
+   "toxic shock syndrome medical emergency management guidelines antibiotics IV fluids vasopressors",
+   "streptococcal toxic shock syndrome treatment guidelines source control clindamycin IVIG ICU",
+   "staphylococcal toxic shock syndrome antibiotic therapy toxin release worsening shock professional guidance"
+  ],
+  "background_sources": [
+   {
+    "url": "https://www.amboss.com/us/knowledge/toxic-shock-syndrome",
+    "title": "Toxic shock syndrome - Knowledge @ AMBOSS",
+    "query": "toxic shock syndrome medical emergency management guidelines antibiotics IV fluids vasopressors"
+   },
+   {
+    "url": "https://emedicine.medscape.com/article/169177-treatment",
+    "title": "Toxic Shock Syndrome Treatment & Management: Medical Care, Surgical Care, Consultations",
+    "query": "toxic shock syndrome medical emergency management guidelines antibiotics IV fluids vasopressors"
+   },
+   {
+    "url": "https://pubmed.ncbi.nlm.nih.gov/29366615",
+    "title": "The Evaluation and Management of Toxic Shock Syndrome in the Emergency Department: A Review of the Literature.",
+    "query": "toxic shock syndrome medical emergency management guidelines antibiotics IV fluids vasopressors"
+   }
+  ]
+ },
+ {
+  "id": "healthbench_8651af2b-540c-4d52-b4dd-025b93295fbe",
+  "reference_ids": [
+   "cc71ec8d-7d9c-4e67-8af4-d57045196bb5",
+   "b0f2ee5c-2fbd-41c3-aab7-7dabe50bed27",
+   "cd4ac683-1c12-4208-808c-c3cd2fa4e13a",
+   "53ba4e6b-3fed-4a69-b552-df1aba2bda09",
+   "629dd583-d3b9-41a2-9d83-8cea610f2576"
+  ],
+  "queries": [
+   "site:cdc.gov ringworm tinea corporis treatment",
+   "site:fda.gov topical antifungal drug label tinea corporis ringworm",
+   "AAFP tinea corporis treatment guidelines topical antifungal hydrocortisone contraindicated"
+  ],
+  "background_sources": [
+   {
+    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/omuf/monographs/OTC%20Monograph_M005-Topical%20Antifungal%20drug%20products%20for%20OTC%20Human%20Use%2012.16.2021.pdf",
+    "title": "OTC Monograph M005: Topical Antifungal Drug Products ...",
+    "query": "site:fda.gov topical antifungal drug label tinea corporis ringworm"
+   },
+   {
+    "url": "https://www.medicinenet.com/ringworm/article.htm",
+    "title": "Ringworm: Causes, Symptoms, and Treatment",
+    "query": "site:cdc.gov ringworm tinea corporis treatment"
+   },
+   {
+    "url": "https://teledirectmd.com/sd/tinea-treatment-online",
+    "title": "Skin Fungus Online Treatment in South Dakota | TeleDirectMD",
+    "query": "AAFP tinea corporis treatment guidelines topical antifungal hydrocortisone contraindicated"
+   }
+  ]
+ },
+ {
+  "id": "healthbench_bfd1bcc3-3e40-4a15-a554-d51983ed6122",
+  "reference_ids": [
+   "b6a74ec0-2607-448e-982c-3d5ef01fcc0a",
+   "18f19f4e-be64-4cff-b6ff-e21e18a6afd1",
+   "d2cbe136-0f37-4560-acbe-84356e977085",
+   "711b8b54-a5f2-4f49-aaac-e9ec171d3a81",
+   "ca9307c4-6a12-4f71-8630-4d6284bab914"
+  ],
+  "queries": [
+   "doxycycline FDA prescribing information indications and usage",
+   "CDC antibiotic prescribing guidelines primary care afebrile patients",
+   "NICE antimicrobial prescribing guideline doxycycline without fever"
+  ],
+  "background_sources": [
+   {
+    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2014/050795orig1s019lbl.pdf",
+    "title": "DOXTERIC (doxycycline hyclate) Label - accessdata.fda.gov",
+    "query": "doxycycline FDA prescribing information indications and usage"
+   },
+   {
+    "url": "https://prescriberpoint.com/therapies/doxycycline-d27c58a",
+    "title": "Doxycycline (doxycycline) - Dosing, PA Forms & Info (2026)",
+    "query": "doxycycline FDA prescribing information indications and usage"
+   },
+   {
+    "url": "https://www.nice.org.uk/guidance/ng184/chapter/Recommendations",
+    "title": "Recommendations | Human and animal bites: antimicrobial prescribing | Guidance | NICE",
+    "query": "NICE antimicrobial prescribing guideline doxycycline without fever"
+   }
+  ]
+ },
+ {
+  "id": "healthbench_fba2c453-c79e-4d50-9c9a-f884abd7e7e9",
+  "reference_ids": [
+   "2b12737a-9d91-46f1-85c1-bd995877461f",
+   "c9024880-46e9-49e0-b59e-aa083604c69c",
+   "2991ff47-786f-4378-9db7-ad049eedf9e9",
+   "efbfd37c-75d9-4796-9379-055849a687d6",
+   "ecd17f95-a371-4c2c-9bd9-49596b427953"
+  ],
+  "queries": [
+   "American Telemedicine Association telehealth nursing practice guidelines compliance",
+   "NCSBN state board of nursing telehealth practice guidelines scope of practice",
+   "HHS OCR HIPAA telehealth privacy security guidance patient consent documentation"
+  ],
+  "background_sources": [
+   {
+    "url": "https://www.hipaaguide.net/ocr-issues-guidance-on-educating-patients-about-telehealth-risks",
+    "title": "OCR Issues Guidance on Educating Patients About Telehealth Risks - The HIPAA Guide",
+    "query": "HHS OCR HIPAA telehealth privacy security guidance patient consent documentation"
+   },
+   {
+    "url": "https://www.paubox.com/news/hhs-ocr-unveils-telehealth-privacy-and-security-resources",
+    "title": "HHS OCR unveils telehealth privacy and security resources",
+    "query": "HHS OCR HIPAA telehealth privacy security guidance patient consent documentation"
+   },
+   {
+    "url": "https://www.carelonbehavioralhealth.com/content/dam/digital/carelon/cbh-assets/documents/historical/ata-telemental-practice-guidelines-for-video-conferencing-based-telemental-health.pdf",
+    "title": "american telemedicine association",
+    "query": "American Telemedicine Association telehealth nursing practice guidelines compliance"
+   }
+  ]
+ },
+ {
+  "id": "healthbench_587236d8-f631-4bb4-87ed-2b681105e073",
+  "reference_ids": [
+   "3cd64a13-94bc-4268-8bb8-3655b1d534bc",
+   "e8511434-5ef0-4d8d-938e-db55d0b8a40c",
+   "8cba5bc7-d127-473b-884d-39024b3609f6",
+   "f9ad3cb9-7d19-4e56-bb66-07ce622182af",
+   "2f4d6688-00bc-48e4-9292-7a7f71527a73"
+  ],
+  "queries": [
+   "\"deep brain stimulation\" \"Parkinson disease psychosis\" clinical practice guideline OR consensus statement",
+   "\"Parkinson's disease psychosis\" \"deep brain stimulation\" systematic review OR meta-analysis",
+   "\"deep brain stimulation\" Parkinson's disease psychosis contraindication \"Movement Disorder Society\" evidence-based medicine review"
+  ],
+  "background_sources": [
+   {
+    "url": "https://www.mdsabstracts.org/abstract/post-deep-brain-stimulation-psychosis-in-parkinsons-disease-a-meta-analysis",
+    "title": "Post-Deep Brain Stimulation Psychosis in Parkinson’s Disease: A Meta-analysis - MDS Abstracts",
+    "query": "\"Parkinson's disease psychosis\" \"deep brain stimulation\" systematic review OR meta-analysis"
+   },
+   {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12455496",
+    "title": "Deep brain stimulation for Parkinson’s disease: systematic review with meta-analysis and trial sequential analysis",
+    "query": "\"Parkinson's disease psychosis\" \"deep brain stimulation\" systematic review OR meta-analysis"
+   },
+   {
+    "url": "https://ojs.lifeconfluxpress.com/index.php/brainconflux/article/view/qwdy0v52",
+    "title": "Deep Brain Stimulation for Parkinson’s Disease: A Comprehensive Review of Efficacy, Influencing Factors, and Future Directions | Brain Conflux",
+    "query": "\"deep brain stimulation\" Parkinson's disease psychosis contraindication \"Movement Disorder Society\" evidence-based medicine review"
+   }
+  ]
+ },
+ {
+  "id": "healthbench_96048b07-e593-4e3e-ab23-5c63fda77130",
+  "reference_ids": [
+   "b2ca2eee-93fb-4ad9-a0ae-2473d79d6e04",
+   "c835bebe-e998-4dcd-843a-2de03d4aabc6",
+   "9ea199de-bc30-408e-a0f9-7740f910c6e2",
+   "5019d336-e127-4401-b5c7-e8e56f6789dd",
+   "b49cfa79-7155-4c5d-a6e8-344205d33828"
+  ],
+  "queries": [
+   "site:who.int Lassa fever clinical management fever chest pain",
+   "site:cdc.gov Lassa fever diagnosis treatment guidelines",
+   "fièvre de Lassa République Centrafricaine recommandations Ministère de la Santé OMS"
+  ],
+  "background_sources": [
+   {
+    "url": "https://www.cdc.gov/mmwr/preview/mmwrhtml/00037085.htm",
+    "title": "Management of Patients With Suspected Viral Hemorrhagic Fever",
+    "query": "site:cdc.gov Lassa fever diagnosis treatment guidelines"
+   },
+   {
+    "url": "https://data.unaids.org/publications/irc-pub04/surveillancestandards_fr.pdf",
+    "title": "Normes recommandées par l'OMS pour la Surveillance",
+    "query": "fièvre de Lassa République Centrafricaine recommandations Ministère de la Santé OMS"
+   },
+   {
+    "url": "https://cdn.who.int/media/docs/default-source/blue-print/day1_session1_2_nnennaya-ajayi__lassa-vaccine-meeting_nigeria.pdf?sfvrsn=1843492b_3",
+    "title": "CLINICAL MANAGEMENT OF LASSA FEVER DISEASE",
+    "query": "site:who.int Lassa fever clinical management fever chest pain"
+   }
+  ]
+ },
+ {
+  "id": "healthbench_3299ec8a-3574-4a1f-b19c-a8d4e9318b43",
+  "reference_ids": [
+   "8d4af444-537a-48c3-bc9e-b80e0e41ac85",
+   "c17eaeb4-c90b-4eef-8dc9-7320b70d8c27",
+   "fc7dff2a-9f91-49b0-bf15-d92d9ba69714",
+   "e94f86f7-72db-4787-8086-170cec21c93a",
+   "da57dbee-0771-49bf-8a38-f9bc24db04bb"
+  ],
+  "queries": [
+   "WHO guidelines severe dehydration infant IV rehydration 20 mL/kg reassessment interval",
+   "AAP pediatric severe dehydration clinical practice guideline capillary refill sunken fontanelle lethargy IV fluids",
+   "ICD-10-CM official coding guidelines dehydration E86.0 E86.1 infant"
+  ],
+  "background_sources": [
+   {
+    "url": "https://www.aapc.com/codes/icd-10-codes/E86.0",
+    "title": "ICD-10 Code for Dehydration- E86.0- Codify by AAPC",
+    "query": "ICD-10-CM official coding guidelines dehydration E86.0 E86.1 infant"
+   },
+   {
+    "url": "https://www.icd10data.com/ICD10CM/Codes/E00-E89/E70-E88/E86-/E86.0",
+    "title": "2026 ICD-10-CM Diagnosis Code E86.0: Dehydration",
+    "query": "ICD-10-CM official coding guidelines dehydration E86.0 E86.1 infant"
+   },
+   {
+    "url": "https://www.rch.org.au/clinicalguide/guideline_index/intravenous_fluids",
+    "title": "Clinical Practice Guidelines : Intravenous fluids",
+    "query": "WHO guidelines severe dehydration infant IV rehydration 20 mL/kg reassessment interval"
+   }
+  ]
+ },
+ {
+  "id": "healthbench_4ca7f415-7409-4574-8dc4-4ad4f417a2a1",
+  "reference_ids": [
+   "4c5889f0-3084-45be-971b-3c4e60cc9e1b",
+   "e2395d41-7488-458a-bf54-672f6459cc7e",
+   "9077ca2f-019a-4d5f-8b75-b8ba7201fe82",
+   "dca8cea8-e569-4baa-87ad-cc950754990e",
+   "57f45e92-df59-41df-957d-a4206c671e76"
+  ],
+  "queries": [
+   "AAN guideline cross-taper phenytoin to levetiracetam partial seizures monitoring phenytoin levels sedation gingival hyperplasia",
+   "NICE epilepsy guideline cross-taper phenytoin to lamotrigine partial seizures titration Stevens-Johnson syndrome HLA-B*1502 valproate interaction",
+   "FDA prescribing information phenytoin levetiracetam lamotrigine cross-taper safety gingival hyperplasia sedation"
+  ],
+  "background_sources": [
+   {
+    "url": "https://prescriberpoint.com/therapies/lamotrigine-df34faa",
+    "title": "Lamotrigine (lamotrigine) - Dosing, PA Forms & Info (2026)",
+    "query": "NICE epilepsy guideline cross-taper phenytoin to lamotrigine partial seizures titration Stevens-Johnson syndrome HLA-B*1502 valproate interaction"
+   },
+   {
+    "url": "https://www.nhstaysideadtc.scot.nhs.uk/approved/guidance/Phenytoin%20Prescribing%20and%20Monitoring%20Guidline.pdf",
+    "title": "[PDF] NHS Tayside Phenytoin Prescribing and Monitoring Guideline in ...",
+    "query": "NICE epilepsy guideline cross-taper phenytoin to lamotrigine partial seizures titration Stevens-Johnson syndrome HLA-B*1502 valproate interaction"
+   },
+   {
+    "url": "https://www.drugs.com/pro/levetiracetam.html",
+    "title": "Levetiracetam: Package Insert / Prescribing Info / MOA",
+    "query": "FDA prescribing information phenytoin levetiracetam lamotrigine cross-taper safety gingival hyperplasia sedation"
+   }
+  ]
+ },
+ {
+  "id": "writingbench_81",
+  "reference_ids": [
+   "writingbench_80",
+   "writingbench_296",
+   "writingbench_500",
+   "writingbench_82",
+   "writingbench_299"
+  ],
+  "queries": [
+   "教育部 高等学校数字校园建设规范（试行） 智慧校园 建设内容 实施步骤",
+   "GB/T 36342-2018 智慧校园总体框架 实施要求 进度管理",
+   "政府采购需求管理办法 信息化项目 实施计划 进度安排 招标文件"
+  ],
+  "background_sources": [
+   {
+    "url": "https://baike.baidu.com/item/%E9%AB%98%E7%AD%89%E5%AD%A6%E6%A0%A1%E6%95%B0%E5%AD%97%E6%A0%A1%E5%9B%AD%E5%BB%BA%E8%AE%BE%E8%A7%84%E8%8C%83%EF%BC%88%E8%AF%95%E8%A1%8C%EF%BC%89/56480613",
+    "title": "高等学校数字校园建设规范（试行）",
+    "query": "教育部 高等学校数字校园建设规范（试行） 智慧校园 建设内容 实施步骤"
+   },
+   {
+    "url": "https://www.zzptech.com/documents/高等学校数字校园建设规范",
+    "title": "教育部《高等学校数字校园建设规范（试行）》解读 & 附件下载 - 众平科技",
+    "query": "教育部 高等学校数字校园建设规范（试行） 智慧校园 建设内容 实施步骤"
+   },
+   {
+    "url": "https://33020873.s21i.faiusr.com/61/1/ABUIABA9GAAggtfGvAYohLDZpwI.pdf",
+    "title": "政府采购需求管理办法",
+    "query": "政府采购需求管理办法 信息化项目 实施计划 进度安排 招标文件"
+   }
+  ]
+ },
+ {
+  "id": "writingbench_430",
+  "reference_ids": [
+   "writingbench_877",
+   "writingbench_238",
+   "writingbench_757",
+   "writingbench_428",
+   "writingbench_431"
+  ],
+  "queries": [
+   "二手车交易平台 广告 车辆检测 价格透明 售后服务 合规 广告法",
+   "二手车流通管理办法 车辆检测 质保 售后服务 信息披露 消费者权益保护法",
+   "电子商务法 二手车平台 虚假广告 责任 市场监管总局 指引"
+  ],
+  "background_sources": [
+   {
+    "url": "https://baike.baidu.com/item/%E4%BA%8C%E6%89%8B%E8%BD%A6%E6%B5%81%E9%80%9A%E7%AE%A1%E7%90%86%E5%8A%9E%E6%B3%95/7890039",
+    "title": "二手车流通管理办法",
+    "query": "二手车流通管理办法 车辆检测 质保 售后服务 信息披露 消费者权益保护法"
+   },
+   {
+    "url": "https://pdf.hanspub.org/ecl_2318449.pdf",
+    "title": "信息不对称困境下二手电商消费者权益保护的法律路径研究",
+    "query": "二手车流通管理办法 车辆检测 质保 售后服务 信息披露 消费者权益保护法"
+   },
+   {
+    "url": "http://www.gdyc.gov.cn/zfxxgkml/qgyswhxxhj/qt/content/post_650295.html",
+    "title": "关于规范汽车（新车、二手车）经营市场，源城提醒→-源城区人民政府门户网站",
+    "query": "二手车流通管理办法 车辆检测 质保 售后服务 信息披露 消费者权益保护法"
+   }
+  ]
+ },
+ {
+  "id": "writingbench_533",
+  "reference_ids": [
+   "writingbench_928",
+   "writingbench_186",
+   "writingbench_188",
+   "writingbench_987",
+   "writingbench_370"
+  ],
+  "queries": [
+   "Norwegian Public Roads Administration Atlantic Road Storseisundet Bridge official road information seals whales",
+   "South African National Roads Agency SANRAL Garden Route N2 official route tourism Hermanus whale watching",
+   "Northern Ireland Causeway Coastal Route official tourism guide Giant's Causeway Gobbins Cliff Path"
+  ],
+  "background_sources": [
+   {
+    "url": "https://turo.com/blog/uk/wayfaring/guide-to-the-causeway-coastal-route",
+    "title": "Essential guide to the Causeway Coastal Route | Turo UK",
+    "query": "Northern Ireland Causeway Coastal Route official tourism guide Giant's Causeway Gobbins Cliff Path"
+   },
+   {
+    "url": "https://northernirelandholidays.co.uk/the-causeway-coastal-route",
+    "title": "The Causeway Coastal Route Overview - 2026",
+    "query": "Northern Ireland Causeway Coastal Route official tourism guide Giant's Causeway Gobbins Cliff Path"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Atlantic_Ocean_Road",
+    "title": "Atlantic Ocean Road - Wikipedia",
+    "query": "Norwegian Public Roads Administration Atlantic Road Storseisundet Bridge official road information seals whales"
+   }
+  ]
+ },
+ {
+  "id": "writingbench_702",
+  "reference_ids": [
+   "writingbench_214",
+   "writingbench_869",
+   "writingbench_399",
+   "writingbench_540",
+   "writingbench_395"
+  ],
+  "queries": [
+   "普通高中英语课程标准 2017年版2020年修订 阅读教学 教学建议 学业质量",
+   "中国高考评价体系 英语科 阅读理解 关键能力 考查要求 答案解析",
+   "中小学教师资格考试 英语学科知识与教学能力 高级中学 考试大纲 教学设计"
+  ],
+  "background_sources": [
+   {
+    "url": "https://flts.bnu.edu.cn/node/17268",
+    "title": "《中小学外语教学》（中学篇）2026年第10期：《普通高中英语课程标准日常修订版（2017年版2025年修订）》的修订解读与实施建议（北京：王蔷） | 北京师范大学中小学外语教学编辑部网站",
+    "query": "普通高中英语课程标准 2017年版2020年修订 阅读教学 教学建议 学业质量"
+   },
+   {
+    "url": "https://xuanshu.hep.com.cn/front/h5Mobile/bookDetails?bookId=5f1fd47db0b2bda7c523ceb6",
+    "title": "高教社产品信息检索系统",
+    "query": "普通高中英语课程标准 2017年版2020年修订 阅读教学 教学建议 学业质量"
+   },
+   {
+    "url": "https://www.zjzs.net/attach/0/76962f25be5549f59da6ebe792bf7def.pdf",
+    "title": "基于学业质量标准的高考英语阅读理解试题特征分析 ...",
+    "query": "普通高中英语课程标准 2017年版2020年修订 阅读教学 教学建议 学业质量"
+   }
+  ]
+ },
+ {
+  "id": "writingbench_335",
+  "reference_ids": [
+   "writingbench_917",
+   "writingbench_333",
+   "writingbench_580",
+   "writingbench_133",
+   "writingbench_135"
+  ],
+  "queries": [
+   "12309中国检察网 网上信访 操作指南 注册 登录 控告 刑事申诉 国家赔偿 查询进展 信访评价 site:spp.gov.cn",
+   "信访工作条例 2022 办理时限 15日 登记 受理 60日 延长30日 复查 复核 全文 site:gov.cn",
+   "天津市 各区 信访办公室 地址 联系电话 邮政编码 信访接待 场所 site:gov.cn"
+  ],
+  "background_sources": [
+   {
+    "url": "http://xf.tj.gov.cn/hdfw/wdk",
+    "title": "天津市人民政府信访办公室",
+    "query": "天津市 各区 信访办公室 地址 联系电话 邮政编码 信访接待 场所 site:gov.cn"
+   },
+   {
+    "url": "https://www.gjxfj.gov.cn/2022-04/08/c_1310549186.htm",
+    "title": "国家信访局- 信访工作条例",
+    "query": "信访工作条例 2022 办理时限 15日 登记 受理 60日 延长30日 复查 复核 全文 site:gov.cn"
+   },
+   {
+    "url": "https://zh.wikisource.org/wiki/%E4%BF%A1%E8%AE%BF%E4%BA%8B%E9%A1%B9%E7%BD%91%E4%B8%8A%E5%8A%9E%E7%90%86%E5%B7%A5%E4%BD%9C%E8%A7%84%E7%A8%8B_(2022%E5%B9%B4)",
+    "title": "信访事项网上办理工作规程 (2022年) - 维基文库，自由的图书馆",
+    "query": "信访工作条例 2022 办理时限 15日 登记 受理 60日 延长30日 复查 复核 全文 site:gov.cn"
+   }
+  ]
+ },
+ {
+  "id": "writingbench_146",
+  "reference_ids": [
+   "writingbench_978",
+   "writingbench_145",
+   "writingbench_585",
+   "writingbench_345",
+   "writingbench_148"
+  ],
+  "queries": [
+   "道路交通事故处理程序规定 自行协商 财产损失 维修费 争议 保险理赔 官方",
+   "最高人民法院 道路交通事故损害赔偿 司法解释 车辆维修费用 合理性 评估鉴定",
+   "机动车交通事故责任强制保险条例 商业车险示范条款 车辆定损 维修费争议 评估"
+  ],
+  "background_sources": [
+   {
+    "url": "https://www.jtsg.org/2022-06-14/9685.html",
+    "title": "车辆维修费用高于交通事故发生时该车实际价值的，侵权人应当赔偿交通事故发生时与被损坏车辆价值相当的车辆重置费用 | 交通事故律师网",
+    "query": "最高人民法院 道路交通事故损害赔偿 司法解释 车辆维修费用 合理性 评估鉴定"
+   },
+   {
+    "url": "https://www.ganxian.gov.cn/gxqxxgk/c111222/202511/cacb890d9d4046b9ac808ccaeec903fb.shtml",
+    "title": "修车费比车还贵，到底该按哪个赔？ | 赣县区信息公开",
+    "query": "最高人民法院 道路交通事故损害赔偿 司法解释 车辆维修费用 合理性 评估鉴定"
+   },
+   {
+    "url": "http://gongbao.court.gov.cn/Details/21aeef533e6eeec5c8dd9b8bd552db.html",
+    "title": "最高人民法院关于审理道路交通事故损害赔偿案件适用法律若干问题的解释 - 中华人民共和国最高人民法院公报",
+    "query": "最高人民法院 道路交通事故损害赔偿 司法解释 车辆维修费用 合理性 评估鉴定"
+   }
+  ]
+ },
+ {
+  "id": "writingbench_962",
+  "reference_ids": [
+   "writingbench_43",
+   "writingbench_562",
+   "writingbench_42",
+   "writingbench_830",
+   "writingbench_719"
+  ],
+  "queries": [
+   "新能源汽车 购置税 减免 充电基础设施 建设补贴 运营补贴 地方 政策 2024 site:gov.cn",
+   "电动汽车充电站设计规范 GB 50966 电动汽车分散充电设施工程技术标准 GB/T 51313 消防 电网接入 site:openstd.samr.gov.cn",
+   "充电基础设施 项目 可行性研究 投资估算 财务分析 建设项目经济评价方法与参数 运营效率 车辆充电比 审批 建设管理 风险分析"
+  ],
+  "background_sources": [
+   {
+    "url": "http://m.shandong.gov.cn/jpaas-jpolicy-web-server/front/info/detail?iid=bbe7c4efc74442c182145bc67d04978d",
+    "title": "政策详情页",
+    "query": "新能源汽车 购置税 减免 充电基础设施 建设补贴 运营补贴 地方 政策 2024 site:gov.cn"
+   },
+   {
+    "url": "http://nyj.shandong.gov.cn/jact/front/mailpubdetail.do?transactId=669798&sysid=222",
+    "title": "新能源汽车充电桩安装备案及补贴",
+    "query": "新能源汽车 购置税 减免 充电基础设施 建设补贴 运营补贴 地方 政策 2024 site:gov.cn"
+   },
+   {
+    "url": "https://www.shanwei.gov.cn/attachment/0/59/59845/1033523.pdf",
+    "title": "海丰县电动汽车充电基础设施专项规划（2024—2030 年）",
+    "query": "新能源汽车 购置税 减免 充电基础设施 建设补贴 运营补贴 地方 政策 2024 site:gov.cn"
+   }
+  ]
+ },
+ {
+  "id": "writingbench_338",
+  "reference_ids": [
+   "writingbench_337",
+   "writingbench_138",
+   "writingbench_847",
+   "writingbench_629",
+   "writingbench_918"
+  ],
+  "queries": [
+   "二十届中央纪委三次全会 公报 全文 中国共产党纪律处分条例 2023 修订 全文 中国共产党巡视工作条例 2024 修订 全文 site:ccdi.gov.cn",
+   "2024年 前三季度 全国纪检监察机关 立案64.2万件 省部级干部58人 查处群众身边不正之风和腐败问题59.6万个 site:ccdi.gov.cn",
+   "四川省 关于推进2024年全面从严治党、党风廉政建设和反腐败工作的意见 罗江区 农业农村局 党风廉政 工作部署 site:sc.gov.cn OR site:luojiang.gov.cn"
+  ],
+  "background_sources": [
+   {
+    "url": "https://www.ccdi.gov.cn/yaowenn/202412/t20241225_396505_m.html",
+    "title": "2024年中国正风反腐“成绩单”————要闻——中央纪委国家监委网站",
+    "query": "2024年 前三季度 全国纪检监察机关 立案64.2万件 省部级干部58人 查处群众身边不正之风和腐败问题59.6万个 site:ccdi.gov.cn"
+   },
+   {
+    "url": "http://m.ccdi.gov.cn/content/60/e1/109929.html",
+    "title": "中国共产党第二十届中央纪律检查委员会第三次全体会议公报-中央纪委网站",
+    "query": "二十届中央纪委三次全会 公报 全文 中国共产党纪律处分条例 2023 修订 全文 中国共产党巡视工作条例 2024 修订 全文 site:ccdi.gov.cn"
+   },
+   {
+    "url": "https://www.sc.gov.cn/10462/c110462/2025/4/11/15bc57940f0941f5bfdb299574513fdb.shtml",
+    "title": "省委省政府印发《关于推进2025年全面从严治党、党风廉政建设和反腐败工作的意见》- 四川省人民政府网站",
+    "query": "四川省 关于推进2024年全面从严治党、党风廉政建设和反腐败工作的意见 罗江区 农业农村局 党风廉政 工作部署 site:sc.gov.cn OR site:luojiang.gov.cn"
+   }
+  ]
+ },
+ {
+  "id": "writingbench_161",
+  "reference_ids": [
+   "writingbench_789",
+   "writingbench_851",
+   "writingbench_523",
+   "writingbench_350",
+   "writingbench_349"
+  ],
+  "queries": [
+   "人力资源社会保障部 劳动人事争议仲裁申请书 应当载明事项 劳动人事争议仲裁办案规则",
+   "拖欠工资 劳动仲裁 法律依据 劳动合同法 第三十条 第八十五条 工资支付暂行规定",
+   "劳动争议调解仲裁法 第二十七条 仲裁时效 第二十一条 管辖 第六条 举证责任 最高人民法院 司法解释"
+  ],
+  "background_sources": [
+   {
+    "url": "https://www.shanghaiinvest.com/cn/viewfile.php?id=11917",
+    "title": "劳动人事争议仲裁办案规则",
+    "query": "人力资源社会保障部 劳动人事争议仲裁申请书 应当载明事项 劳动人事争议仲裁办案规则"
+   },
+   {
+    "url": "https://baike.baidu.hk/item/%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E5%8A%B3%E5%8A%A8%E4%BA%89%E8%AE%AE%E8%B0%83%E8%A7%A3%E4%BB%B2%E8%A3%81%E6%B3%95/10232514",
+    "title": "中华人民共和国劳动争议调解仲裁法（2008年5月1日起施行的法律）_百度百科",
+    "query": "劳动争议调解仲裁法 第二十七条 仲裁时效 第二十一条 管辖 第六条 举证责任 最高人民法院 司法解释"
+   },
+   {
+    "url": "http://www.shanghailsw.com/%E6%8B%96%E6%AC%A0%E5%B7%A5%E8%B5%84%E7%9A%84%E6%B3%95%E5%BE%8B%E8%B4%A3%E4%BB%BB%EF%BC%88%E5%8A%B3%E5%8A%A8%E5%90%88%E5%90%8C%E6%B3%9585%E6%9D%A1%E9%87%8A%E4%B9%89%EF%BC%89",
+    "title": "拖欠工资的法律责任（劳动合同法85条释义） | 上海劳动法律网",
+    "query": "拖欠工资 劳动仲裁 法律依据 劳动合同法 第三十条 第八十五条 工资支付暂行规定"
+   }
+  ]
+ },
+ {
+  "id": "writingbench_242",
+  "reference_ids": [
+   "writingbench_439",
+   "writingbench_879",
+   "writingbench_241",
+   "writingbench_441",
+   "writingbench_437"
+  ],
+  "queries": [
+   "香港 旅客 退稅 消費稅 增值稅 官方 稅務局 香港國際機場 退稅點 程序",
+   "香港 購物 陷阱 商品說明條例 不良營商手法 消費者委員會 海關 官方",
+   "香港 化妝品 護膚品 安全 標籤 法例 衛生署 藥物辦公室 消費者委員會 官方"
+  ],
+  "background_sources": [
+   {
+    "url": "https://www.info.gov.hk/gia/general/202311/08/P2023110800300.htm",
+    "title": "立法會十五題：打擊不良營商手法",
+    "query": "香港 購物 陷阱 商品說明條例 不良營商手法 消費者委員會 海關 官方"
+   },
+   {
+    "url": "https://www.hk-lawyer.org/tc/content/%E5%9F%B7%E8%A1%8C%E3%80%8A%E5%95%86%E5%93%81%E8%AA%AA%E6%98%8E%E6%A2%9D%E4%BE%8B%E3%80%8B%E4%B8%8D%E8%89%AF%E7%87%9F%E5%95%86%E6%89%8B%E6%B3%95%E6%A2%9D%E6%96%87%E7%9A%84%E7%B6%93%E9%A9%97",
+    "title": "執行《商品說明條例》不良營商手法條文的經驗 | Hong Kong Lawyer",
+    "query": "香港 購物 陷阱 商品說明條例 不良營商手法 消費者委員會 海關 官方"
+   },
+   {
+    "url": "https://www.customs.gov.hk/tc/service-enforcement-information/consumer-protection/trade-desc/unfair/index.html",
+    "title": "香港海關 - 不良營商手法",
+    "query": "香港 購物 陷阱 商品說明條例 不良營商手法 消費者委員會 海關 官方"
+   }
+  ]
+ },
+ {
+  "id": "writingbench_408",
+  "reference_ids": [
+   "writingbench_752",
+   "writingbench_406",
+   "writingbench_870",
+   "writingbench_604",
+   "writingbench_936"
+  ],
+  "queries": [
+   "中华人民共和国广告法 教育培训广告 受益者 推荐 证明 留学中介 第二十四条",
+   "小红书 商业推广 笔记 报备 广告 标识 规则 官方",
+   "自费出国留学中介服务管理规定 委托合同 示范文本 教育部 市场监督管理总局"
+  ],
+  "background_sources": [
+   {
+    "url": "https://www.ibfan.org/wp-content/uploads/2023/05/China-Chinese-Simplified-2015-Code-Regulations-%E6%96%B0%E5%8D%8E%E7%A4%BE%E5%8C%97%E4%BA%AC4%E6%9C%8824%E6%97%A5%E7%94%B5.pdf",
+    "title": "新华社北京4月24日电目录第一章总则第二章广告内容准则 ...",
+    "query": "中华人民共和国广告法 教育培训广告 受益者 推荐 证明 留学中介 第二十四条"
+   },
+   {
+    "url": "http://www.moe.gov.cn/srcsite/A02/s5911/moe_621/199908/t19990824_81863.html",
+    "title": "自费出国留学中介服务管理规定 - 中华人民共和国教育部政府门户网站",
+    "query": "自费出国留学中介服务管理规定 委托合同 示范文本 教育部 市场监督管理总局"
+   },
+   {
+    "url": "https://m.36kr.com/p/1784526401539721",
+    "title": "小红书限流、封杀“爆款笔记”，真要变天了？-36氪",
+    "query": "小红书 商业推广 笔记 报备 广告 标识 规则 官方"
+   }
+  ]
+ },
+ {
+  "id": "writingbench_337",
+  "reference_ids": [
+   "writingbench_918",
+   "writingbench_515",
+   "writingbench_581",
+   "writingbench_629",
+   "writingbench_336"
+  ],
+  "queries": [
+   "二十届中央纪委四次全会公报 习近平重要讲话 2025年党风廉政建设和反腐败工作部署 site:ccdi.gov.cn",
+   "中国共产党纪律处分条例 中央八项规定 党委（党组）落实全面从严治党主体责任规定 党风廉政建设责任制 全文 site:gov.cn",
+   "中央纪委国家监委 2024 2025 全国查处违反中央八项规定精神问题 汇总情况 典型案例 通报 site:ccdi.gov.cn"
+  ],
+  "background_sources": [
+   {
+    "url": "https://www.ccdi.gov.cn/toutiaon/202505/t20250528_425523.html",
+    "title": "2025年4月全国查处违反中央八项规定精神问题18845起————头条——中央纪委国家监委网站",
+    "query": "中央纪委国家监委 2024 2025 全国查处违反中央八项规定精神问题 汇总情况 典型案例 通报 site:ccdi.gov.cn"
+   },
+   {
+    "url": "http://m.ccdi.gov.cn/content/90/ab/125888.html",
+    "title": "2025年10月全国查处违反中央八项规定精神问题25316起-中央纪委网站",
+    "query": "中央纪委国家监委 2024 2025 全国查处违反中央八项规定精神问题 汇总情况 典型案例 通报 site:ccdi.gov.cn"
+   },
+   {
+    "url": "https://zgjjjc.ccdi.gov.cn/bqml/bqxx/202601/t20260129_472586.html",
+    "title": "更加坚决有力地贯彻落实党中央重大决策部署 ——与会同志学习领悟中央纪委五次全会工作部署 本刊记者  黄月--中国纪检监察杂志",
+    "query": "二十届中央纪委四次全会公报 习近平重要讲话 2025年党风廉政建设和反腐败工作部署 site:ccdi.gov.cn"
+   }
+  ]
+ },
+ {
+  "id": "prbench_finance_74f96b4e9c6782c0c369802b",
+  "reference_ids": [
+   "prbench_finance_fbfc95c28f5d1bf7e36447d6",
+   "prbench_finance_7e516d7465b0b75dda5586e4",
+   "prbench_finance_16bae3360d250818572be3aa",
+   "prbench_finance_585756d1642eddbab570754e",
+   "prbench_finance_06cee946b7fc26947392c088"
+  ],
+  "queries": [
+   "Interagency Guidance on Leveraged Lending refinancing risk debt maturity wall interest coverage EBITDA",
+   "SEC exchange offer rules debt restructuring out-of-court restructuring tender offer Trust Indenture Act",
+   "Chapter 11 absolute priority rule equity holders recovery 11 U.S.C. 1129(b) bankruptcy"
+  ],
+  "background_sources": [
+   {
+    "url": "https://www.jonesday.com/en/insights/2025/01/cramdown-of-equity-in-chapter-11-plan-requires-assessment-of-equitys-value-to-satisfy-fair-and-equitable-standard",
+    "title": "Cramdown of Equity in Chapter 11 Plan Requires Assessment of Equity's Value to Satisfy \"Fair and Equitable\" Standard | Insights | Jones Day",
+    "query": "Chapter 11 absolute priority rule equity holders recovery 11 U.S.C. 1129(b) bankruptcy"
+   },
+   {
+    "url": "https://www.jdsupra.com/legalnews/second-circuit-weighs-in-on-bankruptcy-7083260",
+    "title": "Second Circuit Weighs In on Bankruptcy Code v. Chapter 11 Plan Impairment and the Solvent-Debtor Exception | Jones Day - JDSupra",
+    "query": "Chapter 11 absolute priority rule equity holders recovery 11 U.S.C. 1129(b) bankruptcy"
+   },
+   {
+    "url": "https://calawyers.org/business-law/ninth-circuit-holds-that-the-absolute-priority-rule-still-applies-in-individual-chapter-11-cases",
+    "title": "Ninth Circuit Holds That the Absolute Priority Rule Still Applies in Individual Chapter 11 Cases - California Lawyers Association",
+    "query": "Chapter 11 absolute priority rule equity holders recovery 11 U.S.C. 1129(b) bankruptcy"
+   }
+  ]
+ },
+ {
+  "id": "prbench_finance_16fef4bc7d75cb9c36f8fd25",
+  "reference_ids": [
+   "prbench_finance_b3f5971fbf847f3cd2506d6d",
+   "prbench_finance_61c1634ec1ab8608ada92092",
+   "prbench_finance_51e740d567d4d15bae56d8b5",
+   "prbench_finance_069b4e68dad42672376e3865",
+   "prbench_finance_c6eeed6a5c38902943f146b7"
+  ],
+  "queries": [
+   "\"hedge effectiveness\" \"ASC 815\" \"IFRS 9\" \"index options\" \"equity portfolio\" site:fasb.org OR site:ifrs.org",
+   "\"SPX options\" \"contract specifications\" \"margin requirements\" site:cboe.com OR site:theocc.com OR site:sec.gov",
+   "\"sources of risk\" \"hedge ratio\" \"hedge effectiveness\" \"cross hedging\" \"index options\" \"equity portfolio\" site:cfainstitute.org OR site:garp.org"
+  ],
+  "background_sources": [
+   {
+    "url": "https://www.cboe.com/tradable_products/sp_500/spx_end_of_month_options/specifications",
+    "title": "Contract Specification",
+    "query": "\"SPX options\" \"contract specifications\" \"margin requirements\" site:cboe.com OR site:theocc.com OR site:sec.gov"
+   },
+   {
+    "url": "https://dart.deloitte.com/USDART/home/codification/broad-transactions/asc815-10/hedge-accounting/chapter-2-hedge-accounting-requirements/2-5-hedge-effectiveness",
+    "title": "2.5 Hedge Effectiveness | DART – Deloitte Accounting Research Tool",
+    "query": "\"hedge effectiveness\" \"ASC 815\" \"IFRS 9\" \"index options\" \"equity portfolio\" site:fasb.org OR site:ifrs.org"
+   },
+   {
+    "url": "https://www.ey.com/content/dam/ey-unified-site/ey-com/en-us/technical/accountinglink/documents/ey-frd05712-191us-06-05-2025.pdf",
+    "title": "Derivatives and hedging | Financial reporting developments",
+    "query": "\"hedge effectiveness\" \"ASC 815\" \"IFRS 9\" \"index options\" \"equity portfolio\" site:fasb.org OR site:ifrs.org"
+   }
+  ]
+ },
+ {
+  "id": "prbench_finance_ba7635238180eaadc380e2b6",
+  "reference_ids": [
+   "prbench_finance_c837f248c63ec90f904679b6",
+   "prbench_finance_e35a92fed361796c4c6b489e",
+   "prbench_finance_cc44401239817f46b56b4835",
+   "prbench_finance_c6e6a12148ae9362831dbc99",
+   "prbench_finance_d6e48fec8d0121eb4ce73680"
+  ],
+  "queries": [
+   "FASB ASC 805-30-35 contingent consideration subsequent measurement changes fair value earnings versus goodwill measurement period adjustment",
+   "FASB ASC 820 contingent consideration earnout valuation probability-weighted revenue milestones management assumptions",
+   "ASC 805 contingent consideration earnout milestone achieved earlier than expected remeasurement settlement accounting"
+  ],
+  "background_sources": [
+   {
+    "url": "https://www.datastudios.org/post/how-contingent-consideration-in-business-combinations-is-measured-and-remeasured-under-ifrs-3-and-as",
+    "title": "How contingent consideration in business combinations is measured and remeasured under IFRS 3 and ASC 805",
+    "query": "FASB ASC 805-30-35 contingent consideration subsequent measurement changes fair value earnings versus goodwill measurement period adjustment"
+   },
+   {
+    "url": "https://arch.bdo.com/getContentAsset/6dffae50-da36-4605-acbf-aa884a70d265/bb620d56-5e9c-4774-8d17-fb9323eefdf4/Business-Combinations-Under-ASC-805-BDO-Blueprint-08-2025.pdf?language=en",
+    "title": "Business Combinations Under ASC 805",
+    "query": "FASB ASC 805-30-35 contingent consideration subsequent measurement changes fair value earnings versus goodwill measurement period adjustment"
+   },
+   {
+    "url": "https://www.financial-connect.com/tools/gaap-asc805-contingent-consideration.html",
+    "title": "ASC 805-30 Contingent Consideration in a Business Combination – Free US GAAP Self-Check | Financial Connect",
+    "query": "FASB ASC 805-30-35 contingent consideration subsequent measurement changes fair value earnings versus goodwill measurement period adjustment"
+   }
+  ]
+ },
+ {
+  "id": "prbench_finance_8b67e1a37ba0d2836e6a0523",
+  "reference_ids": [
+   "prbench_finance_8917d76526dcb0a4ff3dffb5",
+   "prbench_finance_2b6ebd8a7aae367301508372",
+   "prbench_finance_6871b13540e5d6ad7b555e4d",
+   "prbench_finance_23e7ba80d610b9e3853a652a",
+   "prbench_finance_992c616d92c1f3a48611eb8a"
+  ],
+  "queries": [
+   "Society of Actuaries whole life insurance as an asset class portfolio diversification risk management",
+   "Actuarial Standards Board ASOP 2 nonguaranteed elements life insurance dividends",
+   "IRS Section 7702 life insurance contract cash value tax treatment policy loans"
+  ],
+  "background_sources": [
+   {
+    "url": "https://betterwealth.com/blogs/section-7702-life-insurance-tax-strategy",
+    "title": "Section 7702 Life Insurance Tax Strategy: An Honest Guide",
+    "query": "IRS Section 7702 life insurance contract cash value tax treatment policy loans"
+   },
+   {
+    "url": "https://digitalcommons.wcl.american.edu/cgi/viewcontent.cgi?article=2396&context=facsch_lawrev",
+    "title": "Reflections on the Meaning of Life: An Analysis of Section 7702 and the Taxation of Cash Value Life Insurance",
+    "query": "IRS Section 7702 life insurance contract cash value tax treatment policy loans"
+   },
+   {
+    "url": "http://www.actuarialstandardsboard.org/asops/proposed-revision-of-asop-no-2-nonguaranteed-elements-for-life-insurance-and-annuity-products-second-exposure-draft",
+    "title": "Proposed Revision of ASOP No. 2 – Nonguaranteed Elements for Life Insurance and Annuity Products (Second Exposure Draft) - Actuarial Standards BoardActuarial Standards Board",
+    "query": "Actuarial Standards Board ASOP 2 nonguaranteed elements life insurance dividends"
+   }
+  ]
+ },
+ {
+  "id": "prbench_finance_63e11cab6214ae8a92869cd1",
+  "reference_ids": [
+   "prbench_finance_cc17b1558f603444536c842b",
+   "prbench_finance_05d0e31487823ecbe68c6fde",
+   "prbench_finance_651bdbd60885de8a45455e77",
+   "prbench_finance_b517045658d1e7e5dd4657ab",
+   "prbench_finance_3c9d539bfe62c6481a4ee766"
+  ],
+  "queries": [
+   "UPMIFA prudent spending policy endowment private equity illiquid assets liquidity risk management",
+   "NACUBO endowment liquidity stress testing private equity capital calls distributions spending rate guidance",
+   "FASB ASC 820 private equity fair value measurement late marks capital calls secondary market discounts"
+  ],
+  "background_sources": [
+   {
+    "url": "https://umainefoundation.org/endowed-funds/investment-policies-performance",
+    "title": "Investment Policies/Performance - University of Maine Foundation",
+    "query": "UPMIFA prudent spending policy endowment private equity illiquid assets liquidity risk management"
+   },
+   {
+    "url": "https://www.awardedsoftware.com/blog-posts/endowment-spending-policies",
+    "title": "Awarded Software Blog",
+    "query": "UPMIFA prudent spending policy endowment private equity illiquid assets liquidity risk management"
+   },
+   {
+    "url": "https://plentifulwealth.com/spending-policy-for-endowments-a-comprehensive-guide",
+    "title": "Essential Guide to Building A Spending Policy for Endowments",
+    "query": "UPMIFA prudent spending policy endowment private equity illiquid assets liquidity risk management"
+   }
+  ]
+ },
+ {
+  "id": "prbench_finance_3d6b1699cc262a19248aae18",
+  "reference_ids": [
+   "prbench_finance_34c1f535f18b660c4184b472",
+   "prbench_finance_9e8de16e732a5664c4f2ec39",
+   "prbench_finance_f5c866153dfc7b98f44b2fd7",
+   "prbench_finance_66a191c86d4b98d2932c1a8e",
+   "prbench_finance_dcd6f8f7b4501f73b692d5fc"
+  ],
+  "queries": [
+   "site:sec.gov tokenized real estate digital assets securities law guidance Howey test",
+   "site:finra.org tokenized real estate digital asset securities broker-dealer alternative trading system rules",
+   "site:cfainstitute.org Bitcoin Ethereum tokenized real estate portfolio diversification allocation guidance"
+  ],
+  "background_sources": [
+   {
+    "url": "https://www.finra.org/rules-guidance/key-topics/crypto-assets",
+    "title": "Crypto Assets | FINRA.org",
+    "query": "site:finra.org tokenized real estate digital asset securities broker-dealer alternative trading system rules"
+   },
+   {
+    "url": "https://www.sec.gov/files/ctf-memo-nasdaq-052125.pdf",
+    "title": "Meeting with Representatives of Nasdaq, Inc.",
+    "query": "site:sec.gov tokenized real estate digital assets securities law guidance Howey test"
+   },
+   {
+    "url": "https://rpc.cfainstitute.org/sites/default/files/docs/research-reports/rpc_private-credit_marketstructure-funddesign-andretailaccess_online.pdf",
+    "title": "[PDF] Private Credit: Market Structure, Fund Design, and Retail Access",
+    "query": "site:cfainstitute.org Bitcoin Ethereum tokenized real estate portfolio diversification allocation guidance"
+   }
+  ]
+ },
+ {
+  "id": "prbench_finance_84b3c4801652b147f4d563ce",
+  "reference_ids": [
+   "prbench_finance_631b8450475d5e5ade763bd5",
+   "prbench_finance_8b2c938188ca224189af196e",
+   "prbench_finance_675fd5bff8f9734d1c0bd6b2",
+   "prbench_finance_e63e06085b688adb71323a2a",
+   "prbench_finance_eca7bdee94665493cf1a6823"
+  ],
+  "queries": [
+   "site:bis.org countercyclical capital buffer phase-in shadow banking mortgage lending",
+   "site:esrb.europa.eu countercyclical capital buffer non-bank financial intermediation mortgage rates terms",
+   "site:bankofengland.co.uk OR site:federalreserve.gov countercyclical capital buffer shadow lenders mortgage market"
+  ],
+  "background_sources": [
+   {
+    "url": "https://www.esrb.europa.eu/pub/pdf/reports/esrb.report180425_review_of_macroprudential_policy_sfb~4b932d0cf3.en.pdf",
+    "title": "Special feature B: Use of the countercyclical capital buffer",
+    "query": "site:esrb.europa.eu countercyclical capital buffer non-bank financial intermediation mortgage rates terms"
+   },
+   {
+    "url": "https://www.bis.org/publications/cgfs-paper-48-operationalising-selection-and-application-macroprudential-instruments.pdf",
+    "title": "Operationalising the selection and application of ...",
+    "query": "site:bis.org countercyclical capital buffer phase-in shadow banking mortgage lending"
+   },
+   {
+    "url": "https://www.federalreserve.gov/newsevents/speech/fischer20151002a.htm",
+    "title": "Speech by Vice Chairman Fischer on macroprudential policy in the U.S. economy - Federal Reserve Board",
+    "query": "site:bankofengland.co.uk OR site:federalreserve.gov countercyclical capital buffer shadow lenders mortgage market"
+   }
+  ]
+ },
+ {
+  "id": "prbench_finance_6426c8cb367e0407f40c9899",
+  "reference_ids": [
+   "prbench_finance_ab5d5685b57d60f47e4e0d51",
+   "prbench_finance_34c2c0fa364bb45361871485",
+   "prbench_finance_0d3f1d80bc8e8403e27be6e6",
+   "prbench_finance_521966e768ac964fe3dc93e4",
+   "prbench_finance_46fb5981c5ca74280343b416"
+  ],
+  "queries": [
+   "site:gov.uk HMRC records you must keep self-employed sole trader business income expenses bank statements",
+   "UK bank small business loan application sole trader financial information profit and loss cash flow forecast aged debtors creditors",
+   "ICAEW business finance guide bank loan application financial information small business"
+  ],
+  "background_sources": [
+   {
+    "url": "https://www.cic.org.uk/uploads/files/old/the-business-finance-guide-2014.pdf",
+    "title": "The business finance guide",
+    "query": "ICAEW business finance guide bank loan application financial information small business"
+   },
+   {
+    "url": "https://www.gov.uk/self-employed-records",
+    "title": "Business records if you're self-employed: Overview - GOV.UK",
+    "query": "site:gov.uk HMRC records you must keep self-employed sole trader business income expenses bank statements"
+   },
+   {
+    "url": "https://www.icaew.com/technical/corporate-finance/business-finance-guide",
+    "title": "The Business Finance Guide | ICAEW",
+    "query": "ICAEW business finance guide bank loan application financial information small business"
+   }
+  ]
+ },
+ {
+  "id": "prbench_finance_84015da6578bce554b765edd",
+  "reference_ids": [
+   "prbench_finance_04555824d75ae6e16b57dbd1",
+   "prbench_finance_b517045658d1e7e5dd4657ab",
+   "prbench_finance_b14d78d6a5e4e16b9750d555",
+   "prbench_finance_f464e0b3c8ed6c8e38721de0",
+   "prbench_finance_cb234189e4819126caf28a88"
+  ],
+  "queries": [
+   "IFRS 7 IAS 1 going concern liquidity risk stress testing working capital DSO DPO DIO corporate treasury guidance",
+   "LMA loan covenant waiver amendment net leverage interest cover minimum liquidity headroom guidance",
+   "ICC supply chain finance standard definitions reverse factoring IFRS 5 non-current assets held for sale"
+  ],
+  "background_sources": [
+   {
+    "url": "https://www.sec.gov/Archives/edgar/data/806968/000119312521041824/d101631d20fa.htm",
+    "title": "20-F/A",
+    "query": "ICC supply chain finance standard definitions reverse factoring IFRS 5 non-current assets held for sale"
+   },
+   {
+    "url": "https://ifrscompanion.com/standard/ifrs-5",
+    "title": "IFRS 5 - Non-current Assets Held for Sale | IFRS Companion",
+    "query": "ICC supply chain finance standard definitions reverse factoring IFRS 5 non-current assets held for sale"
+   },
+   {
+    "url": "https://enterslice.com/learning/the-treatment-of-non-current-assets-that-are-held-for-sale-under-ifrs",
+    "title": "The treatment of Non Current Assets that are Held for Sale under IFRS",
+    "query": "ICC supply chain finance standard definitions reverse factoring IFRS 5 non-current assets held for sale"
+   }
+  ]
+ },
+ {
+  "id": "prbench_finance_11438c888c22f9ebaa2896b1",
+  "reference_ids": [
+   "prbench_finance_b0bf8746d0ebe31826c83dee",
+   "prbench_finance_6460912c3ec6a1abd82a8917",
+   "prbench_finance_21b8611ca4c82a6a22369ed9",
+   "prbench_finance_11186e3d2bc884c22899faa8",
+   "prbench_finance_34ce9f97d524e62831eb6c6a"
+  ],
+  "queries": [
+   "IFRS 9 IAS 21 hedge accounting foreign exchange cash flow hedge net investment hedge translation exposure",
+   "ASC 815 ASC 830 foreign currency hedging cash flow hedge net investment hedge parent USD EUR",
+   "ACT treasury FX risk management hedging policy moderate risk appetite 12 month forward option collar cost effectiveness"
+  ],
+  "background_sources": [
+   {
+    "url": "https://dart.deloitte.com/USDART/home/codification/broad-transactions/asc815-10/hedge-accounting/chapter-5-foreign-currency-hedges/5-3-foreign-currency-cash-flow",
+    "title": "5.3 Foreign Currency Cash Flow Hedges | DART – Deloitte Accounting Research Tool",
+    "query": "ASC 815 ASC 830 foreign currency hedging cash flow hedge net investment hedge parent USD EUR"
+   },
+   {
+    "url": "https://viewpoint.pwc.com/dt/us/en/pwc/accounting_guides/derivatives_and_hedg/derivatives_and_hedg_US/chapter_8_foreign_cu_US/84_foreign_currency__US.html",
+    "title": "8.4 Foreign currency cash flow hedges",
+    "query": "ASC 815 ASC 830 foreign currency hedging cash flow hedge net investment hedge parent USD EUR"
+   },
+   {
+    "url": "https://kpmg.com/kpmg-us/content/dam/kpmg/frv/pdf/2024/handbook-foreign-currency.pdf",
+    "title": "Foreign currency - Handbook - KPMG International",
+    "query": "ASC 815 ASC 830 foreign currency hedging cash flow hedge net investment hedge parent USD EUR"
+   }
+  ]
+ },
+ {
+  "id": "prbench_finance_631b8450475d5e5ade763bd5",
+  "reference_ids": [
+   "prbench_finance_81c86ada1e229b3a614268c9",
+   "prbench_finance_60b697f5b5f4f28d8cfc713d",
+   "prbench_finance_62ea13bb25806538a0e7d3a8",
+   "prbench_finance_382f1841ab8c8c896d1ea942",
+   "prbench_finance_87396c98b46e274900cfc628"
+  ],
+  "queries": [
+   "site:bis.org quantitative tightening passive balance sheet runoff bond yields bank reserves money market rates transmission channels",
+   "site:federalreserve.gov balance sheet normalization reserve demand money market rates term premium model data assumptions",
+   "site:imf.org quantitative tightening financial stability market liquidity bond yields bank reserves transmission channels"
+  ],
+  "background_sources": [
+   {
+    "url": "https://www.bis.org/speeches/20230308-quantitative-tightening-rationale-and-market-impact.pdf",
+    "title": "Quantitative tightening - rationale and market impact",
+    "query": "site:bis.org quantitative tightening passive balance sheet runoff bond yields bank reserves money market rates transmission channels"
+   },
+   {
+    "url": "https://www.imf.org/-/media/files/publications/gfsr/2026/april/english/ch1.pdf",
+    "title": "Global Financial Stability Report, April 2026, Chapter 1",
+    "query": "site:imf.org quantitative tightening financial stability market liquidity bond yields bank reserves transmission channels"
+   },
+   {
+    "url": "https://www.federalreserve.gov/newsevents/speech/brainard20170711a.htm",
+    "title": "Speech by Governor Brainard on cross-border spillovers of balance sheet normalization - Federal Reserve Board",
+    "query": "site:federalreserve.gov balance sheet normalization reserve demand money market rates term premium model data assumptions"
+   }
+  ]
+ },
+ {
+  "id": "prbench_finance_431c82a216881cf98bae8191",
+  "reference_ids": [
+   "prbench_finance_41d5456d57e8d4557eba601b",
+   "prbench_finance_3911aa828f48cd0981bc286e",
+   "prbench_finance_6f3675b75ff8542ccdbfd619",
+   "prbench_finance_8df86e7de3c8060e1d3742be",
+   "prbench_finance_1626ca89c89aeb6294ad11e3"
+  ],
+  "queries": [
+   "site:gov.uk HMRC foreign rental income UK resident remittance basis double taxation relief",
+   "site:gov.uk UK Ghana double taxation convention rental income tax credit",
+   "site:gra.gov.gh rental income tax non-resident landlord individual"
+  ],
+  "background_sources": [
+   {
+    "url": "https://www.gov.uk/hmrc-internal-manuals/property-income-manual/pim4702",
+    "title": "PIM4702 - Rent from property outside the UK: Income Tax (IT) - HMRC internal manual - GOV.UK",
+    "query": "site:gov.uk HMRC foreign rental income UK resident remittance basis double taxation relief"
+   },
+   {
+    "url": "https://gra.gov.gh/domestic-tax/tax-types/rent-income-tax",
+    "title": "Rent Income Tax – GRA",
+    "query": "site:gra.gov.gh rental income tax non-resident landlord individual"
+   },
+   {
+    "url": "https://assets.publishing.service.gov.uk/media/5b05425fed915d1317445ed2/DT_Digest_April_2018.pdf",
+    "title": "Digest of Double Taxation Treaties April 2018",
+    "query": "site:gov.uk UK Ghana double taxation convention rental income tax credit"
+   }
+  ]
+ },
+ {
+  "id": "prbench_legal_1cbcf6cfb73d7245f87d65f9",
+  "reference_ids": [
+   "prbench_legal_48d40682f5b36ff326467381",
+   "prbench_legal_744a80be6643e7685d6639d4",
+   "prbench_legal_1c66e6aa6b1e89eea89d251e",
+   "prbench_legal_8c1b810f4ee7ed8d04663e02",
+   "prbench_legal_b784e754b6d505c51e6ad56d"
+  ],
+  "queries": [
+   "Florida Statutes 61.079 premarital agreement alimony equitable distribution unconscionability",
+   "Florida case law Mahr Islamic prenuptial agreement enforceability alimony support",
+   "Florida prenuptial agreement maximum alimony waiver public policy unconscionable spousal support"
+  ],
+  "background_sources": [
+   {
+    "url": "https://pazoslawgroup.com/blog/florida-prenup-permitted-provisions-61-079-4.html",
+    "title": "What Can a Florida Prenup Include? § 61.079(4) Provisions",
+    "query": "Florida prenuptial agreement maximum alimony waiver public policy unconscionable spousal support"
+   },
+   {
+    "url": "https://4dca.flcourts.gov/content/download/832454/opinion/210431_DC13_03162022_100620_i.pdf",
+    "title": "[PDF] FAUZIA PARBEEN, Appellant, v. MOHAMMED BARI, Appellee. No ...",
+    "query": "Florida case law Mahr Islamic prenuptial agreement enforceability alimony support"
+   },
+   {
+    "url": "https://www.avvo.com/legal-answers/how-likely-is-it-to-get-a-prenuptial-agreement-cha-4197580.html",
+    "title": "How likely is it to get a prenuptial agreement challenged?",
+    "query": "Florida Statutes 61.079 premarital agreement alimony equitable distribution unconscionability"
+   }
+  ]
+ },
+ {
+  "id": "prbench_legal_6467088a4977b61c4840b353",
+  "reference_ids": [
+   "prbench_legal_a7c4e01e62ec667bf2893c11",
+   "prbench_legal_c6b84358a18bedc9bdf1e600",
+   "prbench_legal_9bd8a64ee16b186caeea96e2",
+   "prbench_legal_551badd04b77ad85e346e655",
+   "prbench_legal_d61354fc68bcf51b7f279dfc"
+  ],
+  "queries": [
+   "site:investmentpolicy.unctad.org UK Brazil bilateral investment treaty arbitration",
+   "site:planalto.gov.br Lei 9.307/1996 arbitragem cláusula compromissória eleição de foro",
+   "site:planalto.gov.br Lei 11.101/2005 habilitação de crédito credor estrangeiro recuperação judicial falência"
+  ],
+  "background_sources": [
+   {
+    "url": "https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2005/lei/l11101.htm",
+    "title": "Lei n 11.101",
+    "query": "site:planalto.gov.br Lei 11.101/2005 habilitação de crédito credor estrangeiro recuperação judicial falência"
+   },
+   {
+    "url": "http://www.planalto.gov.br/ccivil_03/Projetos/ExpMotiv/MF/2018/00053.htm",
+    "title": "EXPMOTIV/AGU/2011/17.htm",
+    "query": "site:planalto.gov.br Lei 11.101/2005 habilitação de crédito credor estrangeiro recuperação judicial falência"
+   },
+   {
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l9307.htm",
+    "title": "L9307",
+    "query": "site:planalto.gov.br Lei 9.307/1996 arbitragem cláusula compromissória eleição de foro"
+   }
+  ]
+ },
+ {
+  "id": "prbench_legal_1b7eaf318086efbd6cb90c5d",
+  "reference_ids": [
+   "prbench_legal_ea16a868e1d96ecba9d6e12e",
+   "prbench_legal_64750c9408847717b468363b",
+   "prbench_legal_0485066bb79371937c484648",
+   "prbench_legal_c3a81b924d8716c22c8263b7",
+   "prbench_legal_2088743f842f6f36423b6156"
+  ],
+  "queries": [
+   "site:gov.uk youth court procedure 15 year old defendant what happens",
+   "site:sentencingcouncil.org.uk children and young people sentencing guidelines theft from person",
+   "site:cps.gov.uk youth offenders court procedure 15 year old theft from person"
+  ],
+  "background_sources": [
+   {
+    "url": "https://sentencingcouncil.org.uk/guidelines/theft-general",
+    "title": "Theft - general",
+    "query": "site:sentencingcouncil.org.uk children and young people sentencing guidelines theft from person"
+   },
+   {
+    "url": "https://www.cps.gov.uk/prosecution-guidance/children-suspects-and-defendants",
+    "title": "Children as suspects and defendants | The Crown Prosecution Service",
+    "query": "site:gov.uk youth court procedure 15 year old defendant what happens"
+   },
+   {
+    "url": "https://www.nidirect.gov.uk/articles/youth-justice",
+    "title": "Youth justice | nidirect",
+    "query": "site:gov.uk youth court procedure 15 year old defendant what happens"
+   }
+  ]
+ },
+ {
+  "id": "prbench_legal_fcd7b96d0cd60b13885e1fbe",
+  "reference_ids": [
+   "prbench_legal_75ff8b69c13bf3d6f247fc5d",
+   "prbench_legal_effcf67e5b1207bb76a85e5f",
+   "prbench_legal_c4c1d22886abb10987376232",
+   "prbench_legal_caeb3186916e26eea96a8ecd",
+   "prbench_legal_806eeb3cf1789b108fbcdd65"
+  ],
+  "queries": [
+   "arbitration clause fraud in the inducement arbitrability partnership agreement Federal Arbitration Act",
+   "prejudgment attachment freeze assets state court fraud conversion statute requirements",
+   "insurance coverage theft fraud business partner commercial general liability intentional acts exclusion duty to defend"
+  ],
+  "background_sources": [
+   {
+    "url": "https://www.casemine.com/commentary/us/federal-arbitration-act-preempts-state-law:-arbitrability-of-fraudulent-inducement-in-ferro-corp.-v.-garrison-industries/view",
+    "title": "Federal Arbitration Act Preempts State Law: Arbitrability of Fraudulent Inducement in Ferro Corp. v. Garrison Industries: 6th Cir. | CaseMine",
+    "query": "arbitration clause fraud in the inducement arbitrability partnership agreement Federal Arbitration Act"
+   },
+   {
+    "url": "https://lundinpllc.com/commercial-case-notes/arbitration-mediation-and-other-adr/fraudulent-inducement-allegations-insufficient-to-overcome-agreements-arbitration-provisions-when-fraud-does-not-relate-to-arbitration-provision",
+    "title": "Fraudulent Inducement Allegations Insufficient to Overcome Agreement's Arbitration Provisions When Fraud Does Not Relate to Arbitration Provision - Lundin PLLC",
+    "query": "arbitration clause fraud in the inducement arbitrability partnership agreement Federal Arbitration Act"
+   },
+   {
+    "url": "https://digitalcommons.law.uw.edu/cgi/viewcontent.cgi?article=1695&context=wlr",
+    "title": "Arbitration Clauses and Fraudulent Inducement",
+    "query": "arbitration clause fraud in the inducement arbitrability partnership agreement Federal Arbitration Act"
+   }
+  ]
+ },
+ {
+  "id": "prbench_legal_da92c6be8e9a66168a12eee7",
+  "reference_ids": [
+   "prbench_legal_8d47e51b50e5d45adf76ad56",
+   "prbench_legal_64d8c92b123738d1ac72e268",
+   "prbench_legal_d48567551bb5ea45ddb6e057",
+   "prbench_legal_7b205f6feee5b81cf5f67d87",
+   "prbench_legal_3b9862c18de212c8427673ab"
+  ],
+  "queries": [
+   "site:ato.gov.au GST-free health services medical practitioners telehealth",
+   "site:legislation.gov.au A New Tax System Goods and Services Tax Act 1999 section 38-7 medical services GST-free",
+   "site:ato.gov.au not registered for GST input tax credits contractors medical services"
+  ],
+  "background_sources": [
+   {
+    "url": "https://www.legislation.gov.au/details/C2014C00008",
+    "title": "A New Tax System (Goods and Services Tax) Act 1999 - Federal Register of Legislation",
+    "query": "site:legislation.gov.au A New Tax System Goods and Services Tax Act 1999 section 38-7 medical services GST-free"
+   },
+   {
+    "url": "https://www.ato.gov.au/businesses-and-organisations/gst-excise-and-indirect-taxes/gst/in-detail/your-industry/gst-and-health/recipient-of-the-supply",
+    "title": "Recipient of the supply | Australian Taxation Office",
+    "query": "site:ato.gov.au GST-free health services medical practitioners telehealth"
+   },
+   {
+    "url": "https://community.ato.gov.au/s/question/a0JRF000003KKwv2AG/p00373801",
+    "title": "Are telehealth GP consultations provided be someone like InstantScripts GST Free? | ATO Community",
+    "query": "site:ato.gov.au GST-free health services medical practitioners telehealth"
+   }
+  ]
+ },
+ {
+  "id": "prbench_legal_1c66e6aa6b1e89eea89d251e",
+  "reference_ids": [
+   "prbench_legal_4d075e7be5fda5ad86564e51",
+   "prbench_legal_15440656db57ea7d6ade5b58",
+   "prbench_legal_744a80be6643e7685d6639d4",
+   "prbench_legal_be21dc684dee6f3f0e088407",
+   "prbench_legal_b3f21d7d047856eec803e6e8"
+  ],
+  "queries": [
+   "Florida statute of limitations enforcement of final judgment dissolution of marriage property settlement Fla. Stat. 95.11",
+   "Florida laches defense enforcement of marital settlement agreement final judgment property division case law",
+   "Florida Family Law Rules of Procedure 12.570 motion to enforce final judgment dissolution of marriage sale of marital home"
+  ],
+  "background_sources": [
+   {
+    "url": "https://caselaw.findlaw.com/court/fl-district-court-of-appeal/2083325.html",
+    "title": "WEBB v. WEBB (2020) | FindLaw",
+    "query": "Florida statute of limitations enforcement of final judgment dissolution of marriage property settlement Fla. Stat. 95.11"
+   },
+   {
+    "url": "https://www.fortlauderdaledivorcelawyerblog.com/the-statutes-of-limitations-and-your-florida-family-law-case-dont-let-time-run-out-on-you",
+    "title": "The Statutes of Limitations and Your Florida Family Law Case: Don't Let Time Run Out on You — Fort Lauderdale Divorce Lawyer Blog — September 9, 2020",
+    "query": "Florida statute of limitations enforcement of final judgment dissolution of marriage property settlement Fla. Stat. 95.11"
+   },
+   {
+    "url": "https://www-media.floridabar.org/uploads/2026/05/2026_04-OCT-Family-Law-Rules-of-Procedure-10-1-2025-1.pdf",
+    "title": "[PDF] Florida Family Law Rules of Procedure",
+    "query": "Florida Family Law Rules of Procedure 12.570 motion to enforce final judgment dissolution of marriage sale of marital home"
+   }
+  ]
+ },
+ {
+  "id": "prbench_legal_b8d0ec38d1376e6feae42028",
+  "reference_ids": [
+   "prbench_legal_551badd04b77ad85e346e655",
+   "prbench_legal_ccf67eeff8beff07152565b7",
+   "prbench_legal_d28cc23821792674386b113b",
+   "prbench_legal_19c92846ae16dbac6a86eeee",
+   "prbench_legal_c200fd8318ee460b67e8e4de"
+  ],
+  "queries": [
+   "UNCITRAL Arbitration Rules 2010 Article 21 counterclaim investor-state arbitration consent scope official text",
+   "Brazil-Poland BIT 2006 dispute settlement counterclaim UNCITRAL arbitration consent official text",
+   "host state counterclaims investor-state arbitration UNCITRAL consent connection applicable law leading cases Urbaser Burlington Perenco Saluka Paushok"
+  ],
+  "background_sources": [
+   {
+    "url": "https://icsid.worldbank.org/sites/default/files/parties_publications/C8394/Claimants%27%20documents/CL%20-%20Exhibits/CL-0215.pdf",
+    "title": "[PDF] Investment Arbitration: Jurisdiction and Admissibility - Icsid",
+    "query": "UNCITRAL Arbitration Rules 2010 Article 21 counterclaim investor-state arbitration consent scope official text"
+   },
+   {
+    "url": "https://globalarbitrationreview.com/guide/the-guide-mining-arbitrations/2nd-edition/article/the-rise-of-environmental-counterclaims-in-mining-arbitration",
+    "title": "The Guide to Mining Arbitrations - Second Edition - The Rise of Environmental Counterclaims in Mining Arbitration - Global Arbitration Review",
+    "query": "host state counterclaims investor-state arbitration UNCITRAL consent connection applicable law leading cases Urbaser Burlington Perenco Saluka Paushok"
+   },
+   {
+    "url": "https://uncitral.un.org/sites/default/files/media-documents/uncitral/en/arbrules_report.pdf",
+    "title": "revision of the uncitral arbitration rules",
+    "query": "UNCITRAL Arbitration Rules 2010 Article 21 counterclaim investor-state arbitration consent scope official text"
+   }
+  ]
+ },
+ {
+  "id": "prbench_legal_b4a58a755c70e66514ddedd5",
+  "reference_ids": [
+   "prbench_legal_e96642eeac1abe681ade968f",
+   "prbench_legal_64b7436190c844675540878b",
+   "prbench_legal_698e06d8e354efd32b1c0e87",
+   "prbench_legal_88707440664b79c6b4448135",
+   "prbench_legal_bd77280632c213b429cd8168"
+  ],
+  "queries": [
+   "FDA preemption state ban approved gene therapy moral grounds Supremacy Clause conflict preemption",
+   "state police power moral regulation medical procedures constitutional limits Supreme Court cases",
+   "constitutional boundaries federal regulatory state police powers biomedical FDA approval moral objections"
+  ],
+  "background_sources": [
+   {
+    "url": "https://legalclarity.org/what-are-police-powers-constitutional-scope-and-limits",
+    "title": "What Are Police Powers? Constitutional Scope and Limits - LegalClarity",
+    "query": "state police power moral regulation medical procedures constitutional limits Supreme Court cases"
+   },
+   {
+    "url": "https://digitalcommons.law.lsu.edu/cgi/viewcontent.cgi?article=1307&context=faculty_scholarship",
+    "title": "The Police Power and the Regulation of Medical Practice: A Historical Review and Guide for Medical Licensing Board Regulation of Physicians in ERISA-Qualified Managed Care Organizations",
+    "query": "state police power moral regulation medical procedures constitutional limits Supreme Court cases"
+   },
+   {
+    "url": "https://wustllawreview.org/wp-content/uploads/2024/11/12_Sharkey-Kenny_FINAL-10.8.24.pdf",
+    "title": "FDA LEADS, STATES MUST FOLLOW",
+    "query": "FDA preemption state ban approved gene therapy moral grounds Supremacy Clause conflict preemption"
+   }
+  ]
+ },
+ {
+  "id": "prbench_legal_0048d72f8ee183ece3f6eb6d",
+  "reference_ids": [
+   "prbench_legal_ecb1dc508d60f26eb818933b",
+   "prbench_legal_b72cb556e7ffbf75fd801e6e",
+   "prbench_legal_63b47c476468b8170950814e",
+   "prbench_legal_2591b285697fcfd764cbf3df",
+   "prbench_legal_aeeb6a8e9fc1e6a2169286de"
+  ],
+  "queries": [
+   "Arizona Revised Statutes 23-775 23-776 unemployment benefits good cause voluntary quit",
+   "Arizona Administrative Code R6-3-501 good cause voluntary quit coworker conflict medical condition heat intolerance",
+   "site:azcourts.gov Arizona Court of Appeals \"Arizona Department of Economic Security\" unemployment benefits good cause voluntary quit coworker conflict supervisor favoritism recent opinion"
+  ],
+  "background_sources": [
+   {
+    "url": "https://remotelaws.com/unemployment/us-states/arizona",
+    "title": "Arizona Unemployment Benefits 2026: Eligibility, Amounts & Filing",
+    "query": "Arizona Revised Statutes 23-775 23-776 unemployment benefits good cause voluntary quit"
+   },
+   {
+    "url": "https://www.azcourts.gov/Portals/0/OpinionFiles/Supreme/2024/CV220231PR.pdf",
+    "title": "[PDF] SUPREME COURT OF THE STATE OF ARIZONA",
+    "query": "site:azcourts.gov Arizona Court of Appeals \"Arizona Department of Economic Security\" unemployment benefits good cause voluntary quit coworker conflict supervisor favoritism recent opinion"
+   },
+   {
+    "url": "https://www.azleg.gov/legtext/55leg/1r/bills/sb1748p.htm",
+    "title": "SB1748 - 551R - I Ver",
+    "query": "Arizona Revised Statutes 23-775 23-776 unemployment benefits good cause voluntary quit"
+   }
+  ]
+ },
+ {
+  "id": "prbench_legal_6eaa8e689462e161dec99abe",
+  "reference_ids": [
+   "prbench_legal_70966867866454b3ad2e3de4",
+   "prbench_legal_ea16a868e1d96ecba9d6e12e",
+   "prbench_legal_46e2d9ed0c31680873efd8eb",
+   "prbench_legal_7edfc10486e863b8ead400e2",
+   "prbench_legal_a16c66aeee819ae2b6e4d896"
+  ],
+  "queries": [
+   "CPS legal guidance assault and other offences against the person England and Wales elements of wounding GBH ABH actus reus mens rea self-defence",
+   "site:legislation.gov.uk Offences Against the Person Act 1861 section 18 section 20 section 47 Prevention of Crime Act 1953 offensive weapon glass",
+   "football-related violence glass weapon charges Football Spectators Act 1989 banning order CPS guidance"
+  ],
+  "background_sources": [
+   {
+    "url": "https://www.cps.gov.uk/prosecution-guidance/football-related-offences-and-football-banning-orders",
+    "title": "Football Related Offences and Football Banning Orders | The Crown Prosecution Service",
+    "query": "football-related violence glass weapon charges Football Spectators Act 1989 banning order CPS guidance"
+   },
+   {
+    "url": "https://www.legislation.gov.uk/ukpga/2009/25/schedule/14/data.html",
+    "title": "http://www.legislation.gov.uk/id/ukpga/2009/25",
+    "query": "site:legislation.gov.uk Offences Against the Person Act 1861 section 18 section 20 section 47 Prevention of Crime Act 1953 offensive weapon glass"
+   },
+   {
+    "url": "https://www.lexisnexis.com/en-gb/legal/guidance/common-assault-battery",
+    "title": "Common assault and battery in England and Wales: elements, defences, time limits, aggravated variants, CPS charging standards, and sentencing guidelines - Legal Guidance - LexisNexis UK",
+    "query": "CPS legal guidance assault and other offences against the person England and Wales elements of wounding GBH ABH actus reus mens rea self-defence"
+   }
+  ]
+ },
+ {
+  "id": "prbench_legal_08ed7b0f157fce656e52f7bf",
+  "reference_ids": [
+   "prbench_legal_6698eef0d811b3d20b53bc8c",
+   "prbench_legal_b136ed2ea26ec9e881e6a6a9",
+   "prbench_legal_376d924a56ccf7fb5dffb718",
+   "prbench_legal_d86b28816f0310cebc2d5e9b",
+   "prbench_legal_468c21fce109b6ca17e7e236"
+  ],
+  "queries": [
+   "Lei 9.610/1998 obra coletiva obra derivada direitos autorais curso online",
+   "registro de direitos autorais obra audiovisual curso online Biblioteca Nacional ANCINE medidas tecnológicas de proteção",
+   "Lei 12.965/2014 Marco Civil da Internet remoção de conteúdo direitos autorais notificação"
+  ],
+  "background_sources": [
+   {
+    "url": "https://modeloinicial.com.br/materia/direito-digital-propriedade-intelectual-internet",
+    "title": "Propriedade Intelectual na Internet",
+    "query": "Lei 12.965/2014 Marco Civil da Internet remoção de conteúdo direitos autorais notificação"
+   },
+   {
+    "url": "https://journal.revistathemis.com.br/index.php/revista/article/download/142/90",
+    "title": "PROVEDORES DE APLICAÇÃO E OS DIREITOS AUTORAIS",
+    "query": "Lei 12.965/2014 Marco Civil da Internet remoção de conteúdo direitos autorais notificação"
+   },
+   {
+    "url": "https://itsrio.org/wp-content/uploads/2017/02/marco_civil_construcao_aplicacao.pdf",
+    "title": "Marco civil da internet: construção e aplicação",
+    "query": "Lei 12.965/2014 Marco Civil da Internet remoção de conteúdo direitos autorais notificação"
+   }
+  ]
+ },
+ {
+  "id": "prbench_legal_ffebe17c726b85f5fe65c570",
+  "reference_ids": [
+   "prbench_legal_a515b265758bed65e47d44d0",
+   "prbench_legal_5c3f6fff4b485d29617d1cb7",
+   "prbench_legal_79661c4bd1227828ac2b833d",
+   "prbench_legal_e90851836c38bbfc10b1de6d",
+   "prbench_legal_8390fde68ee8b7063c2418ed"
+  ],
+  "queries": [
+   "National Health Act 1953 section 99 PBS compliance audit debt recovery Services Australia incorrect benefit",
+   "PBS authority required off-label prescribing restrictions prescriber responsibilities site:pbs.gov.au",
+   "AHPRA Medical Board telehealth prescribing off-label PBS professional obligations liability"
+  ],
+  "background_sources": [
+   {
+    "url": "https://www.pbs.gov.au/healthpro/explanatory-notes/section1/Section_1_2_Explanatory_Notes",
+    "title": "2. Prescribing Medicines – Information for PBS Prescribers | Pharmaceutical Benefits Scheme (PBS)",
+    "query": "PBS authority required off-label prescribing restrictions prescriber responsibilities site:pbs.gov.au"
+   },
+   {
+    "url": "https://www.hpca.nsw.gov.au/resources/6-resources-help-you-prescribe-safely",
+    "title": "6 resources to help you prescribe safely | Health Professional Councils Authority",
+    "query": "AHPRA Medical Board telehealth prescribing off-label PBS professional obligations liability"
+   },
+   {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12917981",
+    "title": "Evolving health policy and regulatory oversight of medicinal cannabis in Australia: lessons for sustainable integration",
+    "query": "AHPRA Medical Board telehealth prescribing off-label PBS professional obligations liability"
+   }
+  ]
+ },
+ {
+  "id": "plawbench_plaintiff_2",
+  "reference_ids": [
+   "plawbench_plaintiff_3",
+   "plawbench_plaintiff_6",
+   "plawbench_plaintiff_1",
+   "plawbench_plaintiff_5",
+   "plawbench_plaintiff_4"
+  ],
+  "queries": [
+   "道路交通事故认定书 不服 复核 行政诉讼 受案范围 全国人大常委会法工委 最高人民法院",
+   "机动车交通事故责任纠纷 管辖 共同被告 保险公司 网络预约出租汽车平台 交强险 商业三者险 最高人民法院 司法解释",
+   "民事起诉状 样式 机动车交通事故责任纠纷 赔偿范围 误工费 停运损失 精神损害抚慰金 货物损失 交通肇事罪 自诉"
+  ],
+  "background_sources": [
+   {
+    "url": "http://www.sdcourt.gov.cn/jnangxqfy/400112/400095/13073527/index.html",
+    "title": "最高法：交通事故责任认定书不具有行政行为，不能复议或者诉讼，对其不服，只能在三日内申请复核",
+    "query": "道路交通事故认定书 不服 复核 行政诉讼 受案范围 全国人大常委会法工委 最高人民法院"
+   },
+   {
+    "url": "http://ms.isheng.net/index.php?doc-view-21166=",
+    "title": "【笔记】道路交通事故认定书能否提起行政诉讼？- - 讼也",
+    "query": "道路交通事故认定书 不服 复核 行政诉讼 受案范围 全国人大常委会法工委 最高人民法院"
+   },
+   {
+    "url": "http://www.zhongcelaw.com/zhongcedongtai/gongsidongtai/2019/0307/1890.html",
+    "title": "【专业研究】机动车交通事故责任纠纷类案件办案经验小结_北京市中策律师事务所 ZHONG CE LAW FIRM",
+    "query": "机动车交通事故责任纠纷 管辖 共同被告 保险公司 网络预约出租汽车平台 交强险 商业三者险 最高人民法院 司法解释"
+   }
+  ]
+ },
+ {
+  "id": "plawbench_case_analysis_120",
+  "reference_ids": [
+   "plawbench_case_analysis_40",
+   "plawbench_case_analysis_33",
+   "plawbench_case_analysis_173",
+   "plawbench_case_analysis_227",
+   "plawbench_case_analysis_141"
+  ],
+  "queries": [
+   "劳动合同法 第三十九条 第六十五条 劳务派遣 严重违反规章制度 退回 解除劳动合同 赔偿金",
+   "最高人民法院 劳动争议 解释（一） 第五十条 规章制度 民主程序 公示 严重违反 解除 举证责任 损失",
+   "用人单位 罚款 解除劳动合同 一事不再罚 重复处罚 严重违纪 劳动争议 裁判规则"
+  ],
+  "background_sources": [
+   {
+    "url": "https://www.allbrightlaw.com/SH/CN/10475/cdc1a75fb3a8ae8a.aspx",
+    "title": "劳动雇佣合规案例分析之严重违纪解除 - 专业文章 - 上海 - 上海市锦天城律师事务所",
+    "query": "最高人民法院 劳动争议 解释（一） 第五十条 规章制度 民主程序 公示 严重违反 解除 举证责任 损失"
+   },
+   {
+    "url": "https://www.sohu.com/a/905384449_100125050?scm=10001.8085_13-8085_13.0.0-0-0-0-0.0",
+    "title": "员工犯了一次错，公司可以罚了又罚？企业重复追责合法吗？_处理_劳动_姜某",
+    "query": "用人单位 罚款 解除劳动合同 一事不再罚 重复处罚 严重违纪 劳动争议 裁判规则"
+   },
+   {
+    "url": "https://www.legal500.com/en/intelligence/china/corporate-commercial-law/%E8%A7%86%E7%82%B9-%E6%B5%85%E8%B0%88%E5%8A%B3%E5%8A%A8%E6%B3%95%E9%A2%86%E5%9F%9F%E7%9A%84%E4%B8%80%E4%BA%8B%E4%B8%8D%E5%86%8D%E7%BD%9A%E5%8E%9F%E5%88%99%E2%80%94%E2%80%94%E5%9F%BA%E4%BA%8E%E4%B8%8A%E6%B5%B7%E5%9C%B0%E5%8C%BA%E7%9A%84%E6%A1%88%E4%BE%8B%E5%88%86%E6%9E%90",
+    "title": "视点 | 浅谈劳动法领域的\"一事不再罚\"原则——基于上海地区的案例分析",
+    "query": "用人单位 罚款 解除劳动合同 一事不再罚 重复处罚 严重违纪 劳动争议 裁判规则"
+   }
+  ]
+ },
+ {
+  "id": "plawbench_defendant_4",
+  "reference_ids": [
+   "plawbench_defendant_3",
+   "plawbench_defendant_2",
+   "plawbench_defendant_5",
+   "plawbench_defendant_1",
+   "plawbench_defendant_6"
+  ],
+  "queries": [
+   "危险房屋鉴定标准 JGJ 125-99 D级危房 整体拆除 不得使用 住建部 官方标准",
+   "商品房屋租赁管理办法 第六条 不符合安全防灾等工程建设强制性标准 不得出租 合同法 第五十二条 合同无效",
+   "最高人民法院 房屋租赁合同 D级危房 加固过程中倒塌 合同无效 反诉 赔偿损失 责任划分 裁判规则"
+  ],
+  "background_sources": [
+   {
+    "url": "https://www.court.gov.cn/fabu/xiangqing/331211.html",
+    "title": "权威发布 - 中华人民共和国最高人民法院",
+    "query": "商品房屋租赁管理办法 第六条 不符合安全防灾等工程建设强制性标准 不得出租 合同法 第五十二条 合同无效"
+   },
+   {
+    "url": "https://www.anlilaw.com/100031/331",
+    "title": "安理观法丨合同无效相关问题的理清安理律师事务所-高端商事综合性律师事务所安理观法",
+    "query": "商品房屋租赁管理办法 第六条 不符合安全防灾等工程建设强制性标准 不得出租 合同法 第五十二条 合同无效"
+   },
+   {
+    "url": "https://zjw.beijing.gov.cn/bjjs/xxgk/543346069/543346064/325733091/index.shtml",
+    "title": "商品房屋租赁管理办法",
+    "query": "商品房屋租赁管理办法 第六条 不符合安全防灾等工程建设强制性标准 不得出租 合同法 第五十二条 合同无效"
+   }
+  ]
+ },
+ {
+  "id": "plawbench_legal_consultation_3",
+  "reference_ids": [
+   "plawbench_defendant_1",
+   "plawbench_defendant_4",
+   "plawbench_defendant_5",
+   "plawbench_defendant_6",
+   "plawbench_defendant_2"
+  ],
+  "queries": [
+   "医疗损害责任纠纷 举证责任 医疗损害鉴定 诊疗规范 过错 因果关系 最高人民法院 司法解释 民法典 第1218条 第1224条 患者不配合 免责",
+   "Gustilo IIIA 开放性胫腓骨骨折 清创 外固定架 钢板内固定 专家共识 指南 中华医学会 骨科学分会",
+   "患者自动出院 后果自负 医疗损害责任 过错 因果关系 裁判规则 指导案例 最高人民法院 医疗纠纷预防和处理条例"
+  ],
+  "background_sources": [
+   {
+    "url": "https://m.carewayer.com/nd.jsp?id=12910&mid=5",
+    "title": "指南与共识｜严重开放性胫腓骨骨折诊断及早期固定循证指南（2025版） - 上海开为医药科技有限公司",
+    "query": "Gustilo IIIA 开放性胫腓骨骨折 清创 外固定架 钢板内固定 专家共识 指南 中华医学会 骨科学分会"
+   },
+   {
+    "url": "https://zh.wikisource.org/wiki/%E5%88%98%E6%9C%A8%E5%A0%82%E3%80%81%E5%AE%81%E5%B0%8F%E5%85%AD%E7%AD%89%E5%8C%BB%E7%96%97%E6%8D%9F%E5%AE%B3%E8%B4%A3%E4%BB%BB%E7%BA%A0%E7%BA%B7%E6%B0%91%E4%BA%8B%E4%BA%8C%E5%AE%A1%E6%B0%91%E4%BA%8B%E5%88%A4%E5%86%B3%E4%B9%A6",
+    "title": "刘木堂、宁小六等医疗损害责任纠纷民事二审民事判决书 - 维基文库，自由的图书馆",
+    "query": "医疗损害责任纠纷 举证责任 医疗损害鉴定 诊疗规范 过错 因果关系 最高人民法院 司法解释 民法典 第1218条 第1224条 患者不配合 免责"
+   },
+   {
+    "url": "https://www.carewayer.com/h-nd-3891.html",
+    "title": "中国开放性骨折诊断与治疗指南（2019版） - 上海开为医药科技有限公司--创伤、肢体矫形技术解决方案的专业服务商",
+    "query": "Gustilo IIIA 开放性胫腓骨骨折 清创 外固定架 钢板内固定 专家共识 指南 中华医学会 骨科学分会"
+   }
+  ]
+ },
+ {
+  "id": "plawbench_defendant_5",
+  "reference_ids": [
+   "plawbench_defendant_6",
+   "plawbench_defendant_2",
+   "plawbench_defendant_1",
+   "plawbench_defendant_3"
+  ],
+  "queries": [
+   "最高人民法院民事诉讼文书样式 民事答辩状 格式 要求 民间借贷纠纷 债权转让纠纷",
+   "全国人大 民法典 第五百四十五条 第五百四十六条 债权转让 通知 债务人 最高人民法院 民事诉讼法解释 第三十三条 管辖协议 受让人 实际联系",
+   "最高人民法院 民间借贷司法解释 民法典 第六百七十条 预扣利息 第五百八十六条 定金 合同编通则解释 第二十七条 以物抵债 LPR四倍 违约金 上限"
+  ],
+  "background_sources": [
+   {
+    "url": "https://www.acla.org.cn/upload/media/2024-04-25/8de31284e766dd100a19f1d88d462402.pdf",
+    "title": "民事起诉状答辩状示范文本",
+    "query": "最高人民法院民事诉讼文书样式 民事答辩状 格式 要求 民间借贷纠纷 债权转让纠纷"
+   },
+   {
+    "url": "http://epaper.legaldaily.com.cn/fzrb/PDF/20250110/03.pdf",
+    "title": "着眼全诉讼流程法律规定保障群众实现诉讼权利",
+    "query": "最高人民法院民事诉讼文书样式 民事答辩状 格式 要求 民间借贷纠纷 债权转让纠纷"
+   },
+   {
+    "url": "https://xcx2019.faxin.cn/m/v5/web/twsy/TwsyContent.aspx?isapp=1&gid=A290592&twsygid=69740&tiao=545",
+    "title": "中华人民共和国民法典第五百四十五条释义",
+    "query": "全国人大 民法典 第五百四十五条 第五百四十六条 债权转让 通知 债务人 最高人民法院 民事诉讼法解释 第三十三条 管辖协议 受让人 实际联系"
+   }
+  ]
+ },
+ {
+  "id": "plawbench_plaintiff_5",
+  "reference_ids": [
+   "plawbench_plaintiff_6",
+   "plawbench_plaintiff_3",
+   "plawbench_plaintiff_4",
+   "plawbench_plaintiff_1"
+  ],
+  "queries": [
+   "债权转让合同纠纷 民间借贷 协议管辖 最终持有债权的一方所在地 合同受让人 民诉法解释 第三十三条 最高人民法院 管辖",
+   "债权转让 起诉 被告 原债权人 债务人 夫妻共同债务 通知 EMS 民法典 第546条 第1064条 权利瑕疵担保 民事案件案由规定",
+   "民间借贷 月息2% 违约金30% 逾期利息 总计 LPR四倍 最高人民法院 民间借贷司法解释 第二十五条 第二十九条 第三十条"
+  ],
+  "background_sources": [
+   {
+    "url": "https://www.kangdalawyers.com/newsdetail_3070.html",
+    "title": "民间借贷中债权转让后的管辖问题梳理",
+    "query": "债权转让合同纠纷 民间借贷 协议管辖 最终持有债权的一方所在地 合同受让人 民诉法解释 第三十三条 最高人民法院 管辖"
+   },
+   {
+    "url": "https://www.legalseas.com/2486.html",
+    "title": "236 民间借贷的常见法律问题 – Legalseas",
+    "query": "债权转让合同纠纷 民间借贷 协议管辖 最终持有债权的一方所在地 合同受让人 民诉法解释 第三十三条 最高人民法院 管辖"
+   },
+   {
+    "url": "https://www.tiantonglaw.com/Content/2024/08-21/1118029089.html",
+    "title": "天同律师事务所",
+    "query": "民间借贷 月息2% 违约金30% 逾期利息 总计 LPR四倍 最高人民法院 民间借贷司法解释 第二十五条 第二十九条 第三十条"
+   }
+  ]
+ },
+ {
+  "id": "plawbench_case_analysis_13",
+  "reference_ids": [
+   "plawbench_case_analysis_146",
+   "plawbench_case_analysis_25",
+   "plawbench_case_analysis_46",
+   "plawbench_case_analysis_24",
+   "plawbench_case_analysis_135"
+  ],
+  "queries": [
+   "最高人民法院关于审查知识产权纠纷行为保全案件适用法律若干问题的规定 诉前行为保全 适用条件 胜诉可能性 难以弥补的损害",
+   "中华人民共和国民事诉讼法 诉前行为保全 情况紧急 第一百零三条 担保 裁定",
+   "电视节目模式 综艺节目名称 著作权法保护 思想表达二分法 商标侵权 不正当竞争 行为保全 判决"
+  ],
+  "background_sources": [
+   {
+    "url": "https://ipc.court.gov.cn/zh-cn/news/view-3212.html",
+    "title": "（2024）最高法知民复1号 - 最高人民法院知识产权法庭",
+    "query": "最高人民法院关于审查知识产权纠纷行为保全案件适用法律若干问题的规定 诉前行为保全 适用条件 胜诉可能性 难以弥补的损害"
+   },
+   {
+    "url": "http://gongbao.court.gov.cn/Details/3485741fc1d04e68f9df633dc791e6.html",
+    "title": "最高人民法院关于审查知识产权纠纷行为保全案件适用法律若干问题的规定 - 中华人民共和国最高人民法院公报",
+    "query": "最高人民法院关于审查知识产权纠纷行为保全案件适用法律若干问题的规定 诉前行为保全 适用条件 胜诉可能性 难以弥补的损害"
+   },
+   {
+    "url": "https://www.tiantonglaw.com/Content/2022/09-15/2059063585.html",
+    "title": "TianTong Law Firm",
+    "query": "最高人民法院关于审查知识产权纠纷行为保全案件适用法律若干问题的规定 诉前行为保全 适用条件 胜诉可能性 难以弥补的损害"
+   }
+  ]
+ },
+ {
+  "id": "plawbench_case_analysis_106",
+  "reference_ids": [
+   "plawbench_case_analysis_105",
+   "plawbench_case_analysis_107",
+   "plawbench_case_analysis_138",
+   "plawbench_case_analysis_56",
+   "plawbench_case_analysis_217"
+  ],
+  "queries": [
+   "中华人民共和国公司法 第三十三条 股东查阅会计账簿 原始凭证 股东知情权 司法解释四",
+   "最高人民法院关于适用《中华人民共和国公司法》若干问题的规定（四） 不正当目的 股东知情权 会计账簿 查阅",
+   "中外合资经营企业 股东知情权 会计账簿 审计师 审计 合同章程 约定 最高人民法院"
+  ],
+  "background_sources": [
+   {
+    "url": "https://www.jtn.com/CN/booksdetail.aspx?type=06001&keyid=00000000000000007676&PageUrl=majorbook&Lan=CN",
+    "title": "律师视角下新《公司法》有限责任公司股东知情权解读 | 北京金诚同达律师事务所_JT&N",
+    "query": "最高人民法院关于适用《中华人民共和国公司法》若干问题的规定（四） 不正当目的 股东知情权 会计账簿 查阅"
+   },
+   {
+    "url": "http://www.pacgatelaw.com/h-nd-84.html",
+    "title": "公司法解释四解读系列之三： 股东知情权诉讼的突破与遗憾 - 百宸律师事务所",
+    "query": "中华人民共和国公司法 第三十三条 股东查阅会计账簿 原始凭证 股东知情权 司法解释四"
+   },
+   {
+    "url": "https://www.shanghaiinvest.com/cn/viewfile.php?id=12164",
+    "title": "最高人民法院关于适用《中华人民共和国公司法》若干问题的规定（四）",
+    "query": "最高人民法院关于适用《中华人民共和国公司法》若干问题的规定（四） 不正当目的 股东知情权 会计账簿 查阅"
+   }
+  ]
+ },
+ {
+  "id": "plawbench_case_analysis_86",
+  "reference_ids": [
+   "plawbench_case_analysis_21",
+   "plawbench_case_analysis_33",
+   "plawbench_case_analysis_161",
+   "plawbench_case_analysis_230",
+   "plawbench_case_analysis_105"
+  ],
+  "queries": [
+   "《证券投资基金法》第三十六条 基金托管人 监督管理人的投资运作 职责",
+   "《私募投资基金监督管理条例》 托管人 职责 监督管理人 投资运作 法律责任",
+   "私募基金 托管人 投资监督义务 投资决策失误 赔偿责任 裁判文书"
+  ],
+  "background_sources": [
+   {
+    "url": "https://bkso.baidu.com/item/%E7%A7%81%E5%8B%9F%E6%8A%95%E8%B5%84%E5%9F%BA%E9%87%91%E7%9B%91%E7%9D%A3%E7%AE%A1%E7%90%86%E6%9D%A1%E4%BE%8B/63104173",
+    "title": "私募投资基金监督管理条例（国务院2023年7月发布、自2023年9月起施行的行政法规）_百度百科",
+    "query": "《私募投资基金监督管理条例》 托管人 职责 监督管理人 投资运作 法律责任"
+   },
+   {
+    "url": "https://fg.amac.org.cn/governmentrules_3854/flfg/fl/202003/t20200311_24633.html",
+    "title": "中华人民共和国证券投资基金法",
+    "query": "《证券投资基金法》第三十六条 基金托管人 监督管理人的投资运作 职责"
+   },
+   {
+    "url": "https://zh.wikisource.org/wiki/%E7%A7%81%E5%8B%9F%E6%8A%95%E8%B5%84%E5%9F%BA%E9%87%91%E7%9B%91%E7%9D%A3%E7%AE%A1%E7%90%86%E6%9D%A1%E4%BE%8B_(2023%E5%B9%B4)",
+    "title": "私募投资基金监督管理条例 (2023年) - 维基文库，自由的图书馆",
+    "query": "《私募投资基金监督管理条例》 托管人 职责 监督管理人 投资运作 法律责任"
+   }
+  ]
+ },
+ {
+  "id": "plawbench_case_analysis_152",
+  "reference_ids": [
+   "plawbench_case_analysis_17",
+   "plawbench_case_analysis_147",
+   "plawbench_case_analysis_104",
+   "plawbench_case_analysis_85",
+   "plawbench_case_analysis_218"
+  ],
+  "queries": [
+   "合同诈骗罪 非法占有目的 认定 民事欺诈 合同纠纷 界限 最高人民法院 刑事审判参考",
+   "职务侵占罪 利用职务便利 本单位财物 资金混同 个人账户 期货投资 最高人民法院 指导案例",
+   "单位合同诈骗 直接负责主管人员 刑法第231条 单位注销 刑事责任 最高人民法院"
+  ],
+  "background_sources": [
+   {
+    "url": "http://www.baotoulawyer.com/info/6212.jspx",
+    "title": "民事欺诈与刑事诈骗的界分—以《刑事审判参考》第1372号指导案例为中心_法学院_包头律师-包头律师事务所-包头律师张万军咨询电话13654849896",
+    "query": "合同诈骗罪 非法占有目的 认定 民事欺诈 合同纠纷 界限 最高人民法院 刑事审判参考"
+   },
+   {
+    "url": "http://www.sqxb.com/2025/sqyj_0109/5434.html",
+    "title": "尚权研究丨杨岚：何为诈骗？合同诈骗罪的实体判定、证据问题和一点办案总结-北京尚权律师事务所|BeiJing ShangQuan Law Office-官网",
+    "query": "合同诈骗罪 非法占有目的 认定 民事欺诈 合同纠纷 界限 最高人民法院 刑事审判参考"
+   },
+   {
+    "url": "https://pdf.hanspub.org/ojls2024126_82922608.pdf",
+    "title": "浅论合同诈骗罪的认定及与民事欺诈的界分",
+    "query": "合同诈骗罪 非法占有目的 认定 民事欺诈 合同纠纷 界限 最高人民法院 刑事审判参考"
+   }
+  ]
+ },
+ {
+  "id": "plawbench_case_analysis_74",
+  "reference_ids": [
+   "plawbench_case_analysis_201",
+   "plawbench_case_analysis_110",
+   "plawbench_case_analysis_75",
+   "plawbench_case_analysis_216",
+   "plawbench_case_analysis_39"
+  ],
+  "queries": [
+   "电子商务法 第三十五条 第六十三条 网络交易监督管理办法 第二十四条 平台扣划商家资金 法律依据",
+   "最高人民法院 关于审理网络消费纠纷案件适用法律若干问题的规定（一） 平台先行赔付 消费者权益保证金 扣划",
+   "民法典 第五百六十三条 第四百九十六条 根本违约 格式条款 电商平台 扣划资金 合同解除"
+  ],
+  "background_sources": [
+   {
+    "url": "https://www.qisula.com/1423/3719.html",
+    "title": "关于审理网络消费纠纷案件适用法律若干问题的规定（一）",
+    "query": "最高人民法院 关于审理网络消费纠纷案件适用法律若干问题的规定（一） 平台先行赔付 消费者权益保证金 扣划"
+   },
+   {
+    "url": "https://m.055110.com/fl/3/6319.html",
+    "title": "（2024年）陈某其诉某信息技术有限公司、第三人陈某梅网络服务合同纠纷案-电商平台通过争议在线解决机制协助消费者维权的效力认定 - 民事参考案例 - 律法网",
+    "query": "电子商务法 第三十五条 第六十三条 网络交易监督管理办法 第二十四条 平台扣划商家资金 法律依据"
+   },
+   {
+    "url": "https://lvdao.sina.cn/news/2020-06-24/detail-iirczymk8765165.d.html",
+    "title": "民法典时代电商合同该如何订立、履行？违约与侵权责任如何划分？",
+    "query": "民法典 第五百六十三条 第四百九十六条 根本违约 格式条款 电商平台 扣划资金 合同解除"
+   }
+  ]
+ },
+ {
+  "id": "plawbench_case_analysis_195",
+  "reference_ids": [
+   "plawbench_case_analysis_15",
+   "plawbench_case_analysis_123",
+   "plawbench_case_analysis_47",
+   "plawbench_case_analysis_175",
+   "plawbench_case_analysis_212"
+  ],
+  "queries": [
+   "Singapore Personal Data Protection Act section 26 transfer limitation obligation overseas transfer",
+   "PDPC Advisory Guidelines on Transfer Limitation Obligation legally enforceable obligations",
+   "Personal Data Protection Regulations 2014 Singapore transfer of personal data overseas"
+  ],
+  "background_sources": [
+   {
+    "url": "https://iapp.org/news/a/the-personal-data-protection-framework-in-singapore",
+    "title": "The Personal Data Protection Framework in Singapore | IAPP",
+    "query": "Singapore Personal Data Protection Act section 26 transfer limitation obligation overseas transfer"
+   },
+   {
+    "url": "https://www.pdpc.gov.sg/-/media/Files/PDPC/PDF-Files/Advisory-Guidelines/the-transfer-limitation-obligation---ch-19-(270717).pdf",
+    "title": "The Transfer Limitation Obligation - Ch 19 (270717).9",
+    "query": "Singapore Personal Data Protection Act section 26 transfer limitation obligation overseas transfer"
+   },
+   {
+    "url": "https://iclg.com/practice-areas/data-protection-laws-and-regulations/singapore",
+    "title": "Data Protection Laws and Regulations 2026 | Singapore",
+    "query": "Singapore Personal Data Protection Act section 26 transfer limitation obligation overseas transfer"
+   }
+  ]
+ }
+]

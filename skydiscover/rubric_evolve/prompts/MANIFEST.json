@@ -1,0 +1,12 @@
+{
+ "background_head": "0ecdcddbb33831d83ada169b568744e1b5ba86bc5e9ade55d8660b718727e396",
+ "judge_anchor_system": "15107eded2378df704a55ce51e24b25188ed389bb0ca705ea251dba2718363bf",
+ "judge_combo_system": "b36546830e7b1303367522adab5e193163569c47cc6ff636b0c1fdb503ba8888",
+ "judge_joint_system": "2f74414538de59182c7ddba568d92c4963624de70044a26a8935c798aaba23cd",
+ "l2_note": "7663619cbddb797bb8ed90334ae2213ba697cc60f2d888e524cd87cb8ffdbbb0",
+ "proposer_system": "8b945940dff271942458eacc579cf2851e45e5c810a4ef50bb21e5ed791fe47c",
+ "r0_audit_system": "dac5173171c9e4594d0819fb0fb25b91019b930f11b7bb8cb801b4743fe869fc",
+ "r0_ref_head": "d59d9c106c5d9e77e2a3db8c5033354745fc45257bbd16b9951ac1cba66fbc6d",
+ "r0_write_system": "66bdf91ee6fbd1cc3371da05c3ad33412c1b3e2f345076b041c270c0fcdf62dd",
+ "ref_other_head": "8d672942c5b1a09bda886b3ffde2246af28aab5e8c607c26e2cc6a6f5b26addd"
+}

@@ -1,0 +1,1 @@
+Reference material: expert-written grading rubrics for {n} OTHER tasks from the same benchmark, each with its task. They show the kind and the level of detail of requirements that domain experts write for tasks of this type. They are NOT rubrics for this task: do not copy criteria that do not apply to it.
