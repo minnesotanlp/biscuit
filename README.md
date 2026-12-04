@@ -5,9 +5,10 @@
 **[Jingcheng Liang](https://leo-leung04.github.io/) · [Seungyeon Jwa](https://seungyeonlj.github.io/) · [Zhecheng Sheng](https://epsilonzc.github.io/) · [Shuyu Gan](https://shuyugan.github.io/) · [Dongyeop Kang](https://dykang.github.io/)**<br>
 University of Minnesota · Seoul National University
 
-**Status:** active · **Lead:** [Jingcheng Liang](https://leo-leung04.github.io/) · **Area:** evaluation · **Paper:** coming soon
+**Status:** active · **Lead:** [Jingcheng Liang](https://leo-leung04.github.io/) · **Area:** evaluation · **Paper:** [arXiv:2612.05418](https://arxiv.org/abs/2612.05418)
 
 <p>
+  <a href="https://arxiv.org/abs/2612.05418"><img alt="arXiv" src="https://img.shields.io/badge/arXiv-2612.05418-b31b1b.svg"></a>
   <a href="https://minnesotanlp.github.io/biscuit/"><img alt="Website" src="https://img.shields.io/badge/Website-BISCUIT-6c5dab.svg"></a>
   <a href="https://github.com/minnesotanlp/biscuit"><img alt="Code" src="https://img.shields.io/badge/Code-GitHub-24292f.svg"></a>
 </p>
@@ -149,9 +150,13 @@ itself. To grade the final answers with a benchmark's official evaluator, use th
 
 ```bibtex
 @misc{liang2026breaking,
-  title  = {Breaking the Rubric Ceiling: BiLevel Solution-Rubric Co-Evolution for Non-Verifiable Tasks},
-  author = {Liang, Jingcheng and Jwa, Seungyeon and Sheng, Zhecheng and Gan, Shuyu and Kang, Dongyeop},
-  year   = {2026}
+  title         = {Breaking the Rubric Ceiling: BiLevel Solution-Rubric Co-Evolution for Non-Verifiable Tasks},
+  author        = {Liang, Jingcheng and Jwa, Seungyeon and Sheng, Zhecheng and Gan, Shuyu and Kang, Dongyeop},
+  year          = {2026},
+  eprint        = {2612.05418},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.CL},
+  url           = {https://arxiv.org/abs/2612.05418}
 }
 ```
 
